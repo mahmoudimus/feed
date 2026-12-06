@@ -8,9 +8,15 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
+### [AZHenley](https://github.com/AZHenley)
+- 🌟 👤 [AZHenley](https://github.com/AZHenley) Starred [LingDong-/shan-shui-inf](https://github.com/LingDong-/shan-shui-inf)
+  > Procedurally generated Chinese landscape painting.
+
 ### [KIC](https://github.com/KIC)
 - 🌟 👤 [KIC](https://github.com/KIC) Starred [langsearch-ai/langsearch](https://github.com/langsearch-ai/langsearch)
   > Free Web Search API, Free Rerank API, The World Engine For AGI.
+- 🌟 👤 [KIC](https://github.com/KIC) Starred [gnzsnz/ib-gateway-docker](https://github.com/gnzsnz/ib-gateway-docker)
+  > Docker image with IB Gateway/TWS and IBC 
 
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [SohamTilekar/llvm-ir-studio](https://github.com/SohamTilekar/llvm-ir-studio)
@@ -19,6 +25,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [Xe](https://github.com/Xe)
 - 🌟 👤 [Xe](https://github.com/Xe) Starred [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe)
   > HyScribe: Drop-in WordPress Rust replacement
+- 🚀 👤 [Xe](https://github.com/Xe) Made [Xe/hydaelyn](https://github.com/Xe/hydaelyn) public
+  > An experiment in making my own immutable distro. Ignore this space for now.
 
 ### [bbugdigger](https://github.com/bbugdigger)
 - 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
@@ -85,6 +93,52 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Learn Compilers
 - 🍴 👤 [bbugdigger](https://github.com/bbugdigger) Forked [djtodoro/learn-compilers](https://github.com/djtodoro/learn-compilers) to [bbugdigger/learn-compilers](https://github.com/bbugdigger/learn-compilers)
   > Learn Compilers
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [vx-lang/Vx](https://github.com/vx-lang/Vx)
+  > Vx: one language, every chip.
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [reveny/Android-Native-Import-Hide](https://github.com/reveny/Android-Native-Import-Hide)
+  > A library for hiding and retrieving imports in ELF binaries.
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [asLody/SandHook](https://github.com/asLody/SandHook)
+  > Android ART Hook/Native Inline Hook/Single Instruction Hook - support 4.4 - 11.0 32/64 bit - Xposed ...
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [ohchase/plt-rs](https://github.com/ohchase/plt-rs)
+  > Featureful library for iterating and manipulating linux and android application's PLT (Procedure Lin...
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [bytedance/bhook](https://github.com/bytedance/bhook)
+  > A general-purpose Android PLT hook library that supports armeabi-v7a, arm64-v8a, x86 and x86_64.
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [iqiyi/xHook](https://github.com/iqiyi/xHook)
+  > 🔥 A PLT hook library for Android native ELF.
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [LSPosed/LSPosed](https://github.com/LSPosed/LSPosed)
+  > LSPosed Framework
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [Rprop/And64InlineHook](https://github.com/Rprop/And64InlineHook)
+  > Lightweight ARMv8-A(ARM64, AArch64, Little-Endian) Inline Hook Library for Android C/C++
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [sensepost/objection](https://github.com/sensepost/objection)
+  > 📱 objection - runtime mobile exploration
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [androguard/androguard](https://github.com/androguard/androguard)
+  > Reverse engineering and pentesting for Android applications 
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [PeterHackz/project-qemu](https://github.com/PeterHackz/project-qemu)
+  > Custom ARM64 ELF loader that runs Android shared libraries under QEMU, resolving dependencies and re...
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [netanyahu-1948/promon-unpacker](https://github.com/netanyahu-1948/promon-unpacker)
+  > A tool for unpacking the Promon SHIELD native library.
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [libreversing/promon-imports-resolver](https://github.com/libreversing/promon-imports-resolver)
+  > Promon Shield thunk-based indirect call analysis
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [0xobfuscated/HaibaneHook](https://github.com/0xobfuscated/HaibaneHook)
+  > minimal hooking library for arm64
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [matbrik/dejadump](https://github.com/matbrik/dejadump)
+  > Explore self-modifying code across execution epochs in IDA, with per-version disassembly, pseudocode...
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [Byterialab/renef](https://github.com/Byterialab/renef)
+  > mobile reverse engineering framework
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [changjonathanc/flex-nano-vllm](https://github.com/changjonathanc/flex-nano-vllm)
+  > FlexAttention based, minimal vllm-style inference engine for fast Gemma 2 inference.
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [hexreys/vgk-vanguard-research](https://github.com/hexreys/vgk-vanguard-research)
+  > Riot Vanguard 1.19.1-18 reverse engineering · Stage-5 · ETW 0xf33 · VM-exit probes · 68 events · 65 ...
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [hajunwon/libgriffin](https://github.com/hajunwon/libgriffin)
+  > Deobfuscation toolkit for the Griffin obfuscation engine (.grfn sections)
+
+### [dustinblackman](https://github.com/dustinblackman)
+- 🌟 👤 [dustinblackman](https://github.com/dustinblackman) Starred [dustinblackman/tcon](https://github.com/dustinblackman/tcon)
+  > A slightly lazy shell script to run parallel commands with tmux panes through a FIFO queue. 
+
+### [erezsh](https://github.com/erezsh)
+- 🌟 👤 [erezsh](https://github.com/erezsh) Starred [rocky/python-spark](https://github.com/rocky/python-spark)
+  > An Earley-Algorithm Context-free grammar Parser Toolkit
 
 ### [fengjixuchui](https://github.com/fengjixuchui)
 - 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [dougallj/applegpu](https://github.com/dougallj/applegpu) to [fengjixuchui/applegpu](https://github.com/fengjixuchui/applegpu)
@@ -109,15 +163,19 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [johndpope](https://github.com/johndpope) Forked [satellitedown/qwengine](https://github.com/satellitedown/qwengine) to [johndpope/qwengine](https://github.com/johndpope/qwengine)
   > C++20/CUDA inference engine for Qwen4-35B-A3B (NVFP4) on a single RTX 5090
 - 🌟 👤 [johndpope](https://github.com/johndpope) Starred [synvia-corp/Open-Higgsfield](https://github.com/synvia-corp/Open-Higgsfield)
-  > Free and Open-source alternative to Higgsfield — Un-Sensored AI image and video generation & cinema ...
+  > Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seed...
 - 🍴 👤 [johndpope](https://github.com/johndpope) Forked [synvia-corp/Open-Higgsfield](https://github.com/synvia-corp/Open-Higgsfield) to [johndpope/Open-Higgsfield](https://github.com/johndpope/Open-Higgsfield)
-  > Free and Open-source alternative to Higgsfield — Un-Sensored AI image and video generation & cinema ...
+  > Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seed...
 - 🌟 👤 [johndpope](https://github.com/johndpope) Starred [duolahypercho/earthonline](https://github.com/duolahypercho/earthonline)
   > A Rust and wgpu desktop game of San Francisco built from open data
 - 🌟 👤 [johndpope](https://github.com/johndpope) Starred [zhojyu/nedo](https://github.com/zhojyu/nedo)
   > Implementation for Neural Deformable Optimizer (NeDO).
 - 🍴 👤 [johndpope](https://github.com/johndpope) Forked [zhojyu/nedo](https://github.com/zhojyu/nedo) to [johndpope/nedo](https://github.com/johndpope/nedo)
   > Implementation for Neural Deformable Optimizer (NeDO).
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [chingswy/unrender](https://github.com/chingswy/unrender)
+  > Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycle...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [chingswy/unrender](https://github.com/chingswy/unrender) to [johndpope/unrender](https://github.com/johndpope/unrender)
+  > Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycle...
 
 ### [kovyrin](https://github.com/kovyrin)
 - 🌟 👤 [kovyrin](https://github.com/kovyrin) Starred [L9Labs/aroma-typescript](https://github.com/L9Labs/aroma-typescript)
@@ -129,9 +187,9 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [laurci](https://github.com/laurci) Starred [itzg/docker-minecraft-server](https://github.com/itzg/docker-minecraft-server)
   > Docker image that provides a Minecraft Server for Java Edition that automatically installs/upgrades ...
 
-### [mikehearn](https://github.com/mikehearn)
-- 🍴 👤 [mikehearn](https://github.com/mikehearn) Forked [omacom/omarchy](https://github.com/omacom/omarchy) to [mikehearn/omarchy](https://github.com/mikehearn/omarchy)
-  > Beautiful, Modern & Opinionated Linux
+### [lgastako](https://github.com/lgastako)
+- 🌟 👤 [lgastako](https://github.com/lgastako) Starred [imitelis/schemallic](https://github.com/imitelis/schemallic)
+  > schema + malli + pydantic-like toolkit for Clojure
 
 ### [mingrammer](https://github.com/mingrammer)
 - 🌟 👤 [mingrammer](https://github.com/mingrammer) Starred [xikhar/pixelcore](https://github.com/xikhar/pixelcore)
@@ -146,6 +204,12 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Configurable AI chat with TTS/STT
 - 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [Garfield1002/open_sleigh](https://github.com/Garfield1002/open_sleigh) to [mrexodia/open_sleigh](https://github.com/mrexodia/open_sleigh)
   > Community-maintained SLEIGH processor specifications for Ghidra
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [tensorflow/tflite-micro](https://github.com/tensorflow/tflite-micro)
+  > Infrastructure to enable deployment of ML models to low-power resource-constrained embedded targets ...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [SorcererOfPickles/qwen4-loop-adapter-results](https://github.com/SorcererOfPickles/qwen4-loop-adapter-results)
+  > Negative results: adaptive loop depth on Qwen4-35B-A3B with 28GB VRAM (Chinese/English)
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [justrach/nanoattention](https://github.com/justrach/nanoattention) to [mrexodia/nanoattention](https://github.com/mrexodia/nanoattention)
+  > Native Zig and Metal inference for Flint with checked execution contracts
 
 ### [myusuf3](https://github.com/myusuf3)
 - 🌟 👤 [myusuf3](https://github.com/myusuf3) Starred [openai/mcpfs](https://github.com/openai/mcpfs)
@@ -154,18 +218,36 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [nikivdev](https://github.com/nikivdev)
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [oxc-project/tsrs](https://github.com/oxc-project/tsrs)
   > Rust port of the TypeScript 7 type checker
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [nanocodexyz/nanorust](https://github.com/nanocodexyz/nanorust)
+  > A Rust compiler backend for agent swarms: rustc MIR to its own SSA IR, x86-64 and AArch64 machine co...
 
 ### [nitrohorse](https://github.com/nitrohorse)
 - 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty)
   > 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI...
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [ahalotaibi/IPA-Watch](https://github.com/ahalotaibi/IPA-Watch)
+  > Track GitHub releases for sideloaded iOS apps on web and iPhone.
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [Mrgabriel88/qbt-stats](https://github.com/Mrgabriel88/qbt-stats)
+  > qBittorrent statistics dashboard: daily to yearly stats, world map, peers, ISPs/VPNs, hall of fame. ...
 
 ### [oleg-cherednik](https://github.com/oleg-cherednik)
 - 🌟 👤 [oleg-cherednik](https://github.com/oleg-cherednik) Starred [VILA-Lab/Dive-into-Claude-Code](https://github.com/VILA-Lab/Dive-into-Claude-Code)
   > A Systematic Analysis and Discussion of Claude Code for Designing Today's and Future AI Agent System...
 
+### [secYOUre](https://github.com/secYOUre)
+- 🌟 👤 [secYOUre](https://github.com/secYOUre) Starred [Tencent-Hunyuan/Hyra-results](https://github.com/Tencent-Hunyuan/Hyra-results)
+  > Research artifacts from Hyra (/ˈhaɪ.rɑː/)
+
 ### [superp00t](https://github.com/superp00t)
 - 🌟 👤 [superp00t](https://github.com/superp00t) Starred [dhonus/jellyfin-tui](https://github.com/dhonus/jellyfin-tui)
   > 🪼 Modern music streaming client for the terminal
+
+### [zchee](https://github.com/zchee)
+- 🌟 👤 [zchee](https://github.com/zchee) Starred [huggingface/relore](https://github.com/huggingface/relore)
+  > Search the decisions behind the code.
+- 🌟 👤 [zchee](https://github.com/zchee) Starred [Infisical/agent-vault](https://github.com/Infisical/agent-vault)
+  > A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + ...
+- 🌟 👤 [zchee](https://github.com/zchee) Starred [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+  > An AI skill that provides design intelligence for building professional UI/UX across multiple platfo...
 
 
 <!-- nav -->
@@ -173,7 +255,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-06 14:01:06 UTC*
+*Last updated at 2026-12-06 22:07:10 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
