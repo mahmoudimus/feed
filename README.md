@@ -1,70 +1,51 @@
-# Daily GitHub Activity (2026-12-07)
+# Daily GitHub Activity (2026-12-08)
 
 <!-- nav -->
-[← 2026-12-06](archive/2026/12/06.md)
+[← 2026-12-07](archive/2026/12/07.md)
 <!-- /nav -->
 
 Today's public activity from users I follow (plus anyone listed in `custom_users.txt`), updated every 15 minutes.
 
 ## Today's Activity
 
-### [Stanzilla](https://github.com/Stanzilla)
-- 🌟 👤 [Stanzilla](https://github.com/Stanzilla) Starred [planetscale/vtprotobuf](https://github.com/planetscale/vtprotobuf)
-  > A Protocol Buffers compiler that generates optimized marshaling & unmarshaling Go code for ProtoBuf ...
-
-### [fangpenlin](https://github.com/fangpenlin)
-- 🌟 👤 [fangpenlin](https://github.com/fangpenlin) Starred [cowrie/cowrie](https://github.com/cowrie/cowrie)
-  > Cowrie SSH/Telnet Honeypot https://docs.cowrie.org/
-
-### [hsiafan](https://github.com/hsiafan)
-- 🌟 👤 [hsiafan](https://github.com/hsiafan) Starred [seedds/nxnative](https://github.com/seedds/nxnative)
-  > Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO re...
+### [jentfoo](https://github.com/jentfoo)
+- 🍴 👤 [jentfoo](https://github.com/jentfoo) Forked [anthropics/oss-scanner](https://github.com/anthropics/oss-scanner) to [jentfoo/oss-scanner](https://github.com/jentfoo/oss-scanner)
 
 ### [johndpope](https://github.com/johndpope)
-- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [StargazerX0/onebit-wonder](https://github.com/StargazerX0/onebit-wonder)
-  > The H100 has a 1-bit tensor core. Exact binary similarity search (Hamming / Tanimoto) at ~5e12 compa...
-- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [StargazerX0/onebit-wonder](https://github.com/StargazerX0/onebit-wonder) to [johndpope/onebit-wonder](https://github.com/johndpope/onebit-wonder)
-  > The H100 has a 1-bit tensor core. Exact binary similarity search (Hamming / Tanimoto) at ~5e12 compa...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [wrong-nebula/photon2](https://github.com/wrong-nebula/photon2)
+  > IPC-PHOTON v1: Implicit PHOTON Cache Engine (4-Zone Prefix Compiler, 3-Tier Radix k8v4 NVMe Cache, P...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [wrong-nebula/photon2](https://github.com/wrong-nebula/photon2) to [johndpope/photon2](https://github.com/johndpope/photon2)
+  > IPC-PHOTON v1: Implicit PHOTON Cache Engine (4-Zone Prefix Compiler, 3-Tier Radix k8v4 NVMe Cache, P...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [atemusic/atemusic](https://github.com/atemusic/atemusic)
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [atemusic/atemusic](https://github.com/atemusic/atemusic) to [johndpope/atemusic](https://github.com/johndpope/atemusic)
 
-### [mitsuakki](https://github.com/mitsuakki)
-- 🌟 👤 [mitsuakki](https://github.com/mitsuakki) Starred [qzed/irl-maxent](https://github.com/qzed/irl-maxent)
-  > Maximum Entropy and Maximum Causal Entropy Inverse Reinforcement Learning Implementation in Python
+### [mpdehaan](https://github.com/mpdehaan)
+- 🌟 👤 [mpdehaan](https://github.com/mpdehaan) Starred [mpdehaan/microsponge](https://github.com/mpdehaan/microsponge)
+  > (very early WIP) a turn-based "4X" style strategy game for the console
+- 🌟 👤 [mpdehaan](https://github.com/mpdehaan) Starred [mpdehaan/lifegrid](https://github.com/mpdehaan/lifegrid)
+  > Conway's Game of Life, redux
 
-### [qiyuangong](https://github.com/qiyuangong)
-- 🌟 👤 [qiyuangong](https://github.com/qiyuangong) Starred [WecomTeam/wecom-cli](https://github.com/WecomTeam/wecom-cli)
-  > 企业微信开放平台命令行工具 — 让人类和 AI Agent 都能在终端中操作企业微信
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [mxfp0/Qwen4-35B-A3B-NVFP4-RTX-5090](https://github.com/mxfp0/Qwen4-35B-A3B-NVFP4-RTX-5090)
+  > Serve Qwen4 35B-A3B NVFP4 on one RTX 5090 with Hyperflare, DFlash2, vision, 479K KV pool and 16 stre...
 
-### [randombit](https://github.com/randombit)
-- 🌟 👤 [randombit](https://github.com/randombit) Starred [leanprover/cslib](https://github.com/leanprover/cslib)
-  > The Lean Computer Science Library (CSLib)
+### [nikivdev](https://github.com/nikivdev)
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [computer-agent-labs/dew](https://github.com/computer-agent-labs/dew)
+  > Dew, a web browser for macOS
 
-### [realoriginal](https://github.com/realoriginal)
-- 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [justrach/nanoattention](https://github.com/justrach/nanoattention)
-  > Native Zig and Metal inference for Flint with checked execution contracts
-- 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [indexable-inc/blaze](https://github.com/indexable-inc/blaze)
-  > Incremental rust builds up to 92x faster than cargo/rustc. Backed by Y Combinator (F26).
-
-### [shazow](https://github.com/shazow)
-- 🌟 👤 [shazow](https://github.com/shazow) Starred [countessellis/straycat](https://github.com/countessellis/straycat)
-  > An network and protocol troubleshooting utility in the spirit of netcat but with wider application.
-
-### [ssnob](https://github.com/ssnob)
-- 🚀 👤 [ssnob](https://github.com/ssnob) Made [ssnob/RopEmporiumChallenges](https://github.com/ssnob/RopEmporiumChallenges) public
-  > My solutions for the Rop Emporium Challenges
-
-### [vladmihalcea](https://github.com/vladmihalcea)
-- 🌟 👤 [vladmihalcea](https://github.com/vladmihalcea) Starred [jdubois/boot-ui](https://github.com/jdubois/boot-ui)
-  > The missing developer UI for Spring Boot and Quarkus!
-- 🍴 👤 [vladmihalcea](https://github.com/vladmihalcea) Forked [jdubois/boot-ui](https://github.com/jdubois/boot-ui) to [vladmihalcea/boot-ui](https://github.com/vladmihalcea/boot-ui)
-  > The missing developer UI for Spring Boot and Quarkus!
+### [nitrohorse](https://github.com/nitrohorse)
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [anthonyclarka2/sothspell](https://github.com/anthonyclarka2/sothspell)
+  > An LLM-guided and narrated walkthrough of your codebase
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [lhz56/bento](https://github.com/lhz56/bento)
+  > Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that ...
 
 
 <!-- nav -->
-[← 2026-12-06](archive/2026/12/06.md)
+[← 2026-12-07](archive/2026/12/07.md)
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-07 14:21:00 UTC*
+*Last updated at 2026-12-08 03:51:43 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
