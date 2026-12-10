@@ -1,129 +1,76 @@
-# Daily GitHub Activity (2026-12-09)
+# Daily GitHub Activity (2026-12-10)
 
 <!-- nav -->
-[← 2026-12-08](archive/2026/12/08.md)
+[← 2026-12-09](archive/2026/12/09.md)
 <!-- /nav -->
 
 Today's public activity from users I follow (plus anyone listed in `custom_users.txt`), updated every 15 minutes.
 
 ## Today's Activity
 
-### [KIC](https://github.com/KIC)
-- 🌟 👤 [KIC](https://github.com/KIC) Starred [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux)
-  > XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
-
-### [Naville](https://github.com/Naville)
-- 🌟 👤 [Naville](https://github.com/Naville) Starred [larpcity/larp](https://github.com/larpcity/larp)
-  > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
-- 🌟 👤 [Naville](https://github.com/Naville) Starred [abooodix0/MediaLibraryService](https://github.com/abooodix0/MediaLibraryService)
-  > macOS sandbox escape via MediaLibraryService symlink substitution
-
-### [NormXU](https://github.com/NormXU)
-- 🌟 👤 [NormXU](https://github.com/NormXU) Starred [ZekkiCat/Benchmarks-Last-Exam](https://github.com/ZekkiCat/Benchmarks-Last-Exam)
-
-### [Stanzilla](https://github.com/Stanzilla)
-- 🌟 👤 [Stanzilla](https://github.com/Stanzilla) Starred [cool-japan/oxilean](https://github.com/cool-japan/oxilean)
-  > OxiLean is a memory-safe, high-performance Interactive Theorem Prover (ITP) natively integrated into...
-
-### [aslushnikov](https://github.com/aslushnikov)
-- 🍴 👤 [aslushnikov](https://github.com/aslushnikov) Forked [Comfy-Org/ComfyUI_frontend](https://github.com/Comfy-Org/ComfyUI_frontend) to [aslushnikov/ComfyUI_frontend](https://github.com/aslushnikov/ComfyUI_frontend)
-  > Official front-end implementation of ComfyUI
-
-### [bbugdigger](https://github.com/bbugdigger)
-- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [noahware/emu](https://github.com/noahware/emu)
-  > ARM64 instruction emulator written in modern c++.
-
-### [donvito](https://github.com/donvito)
-- 🌟 👤 [donvito](https://github.com/donvito) Starred [lotar/inkling-2-mini-rtx](https://github.com/lotar/inkling-2-mini-rtx)
-  > Open-source TensorFold v6h + Consensus v5.5/v3.3 local inference recipe for Inkling-2-Mini (NVFP4, 2...
-- 🌟 👤 [donvito](https://github.com/donvito) Starred [donvito/runpod-b300-qwen4-35b-a3b](https://github.com/donvito/runpod-b300-qwen4-35b-a3b)
-  > Setup Qwen4-35b-A3B in a RunPod B300 instance
-
-### [eroh92](https://github.com/eroh92)
-- 🌟 👤 [eroh92](https://github.com/eroh92) Starred [lobehub/lobehub](https://github.com/lobehub/lobehub)
-  > 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They tak...
-
-### [fmeum](https://github.com/fmeum)
-- 🍴 👤 [fmeum](https://github.com/fmeum) Forked [bazelbuild/rules_swift](https://github.com/bazelbuild/rules_swift) to [fmeum/rules_swift](https://github.com/fmeum/rules_swift)
-  > Bazel rules to build Swift on Apple and Linux platforms
-
 ### [johndpope](https://github.com/johndpope)
-- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [magenta/magenta-realtime](https://github.com/magenta/magenta-realtime)
-  > Magenta RealTime: An Open-Weights Live Music Model
-- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [RedRoman/Omni-H3-AV](https://github.com/RedRoman/Omni-H3-AV)
-  > Official implementation and interactive demos of Omni-H3-AV: Scaling Universal Audio-Video Restorati...
-- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [RedRoman/Omni-H3-AV](https://github.com/RedRoman/Omni-H3-AV) to [johndpope/Omni-H3-AV](https://github.com/johndpope/Omni-H3-AV)
-  > Official implementation and interactive demos of Omni-H3-AV: Scaling Universal Audio-Video Restorati...
-- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [kenhuangus/harness2-skill](https://github.com/kenhuangus/harness2-skill)
-  > Muse skill for Google's Harness²: scaffold a BenchmarkAdapter for a custom domain, validate c1-c8 ha...
-- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [kenhuangus/harness2-skill](https://github.com/kenhuangus/harness2-skill) to [johndpope/harness2-skill](https://github.com/johndpope/harness2-skill)
-  > Muse skill for Google's Harness²: scaffold a BenchmarkAdapter for a custom domain, validate c1-c8 ha...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [elliotttate/SpliceKit](https://github.com/elliotttate/SpliceKit)
+  > Final Cut Pro, unlocked. A Command Palette, MCP server, and an open plugin framework to do almost an...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [inrainbws/logic_pro_drums_for_opxy](https://github.com/inrainbws/logic_pro_drums_for_opxy)
+  > Export drum kits from Logic Pro / Garage Band's Drum Kit Designer to Teenage Engineering OP-XY forma...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [inrainbws/logic_pro_drums_for_opxy](https://github.com/inrainbws/logic_pro_drums_for_opxy) to [johndpope/logic_pro_drums_for_opxy](https://github.com/johndpope/logic_pro_drums_for_opxy)
+  > Export drum kits from Logic Pro / Garage Band's Drum Kit Designer to Teenage Engineering OP-XY forma...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [willyswaggedout/Drum-Kit-Designer-By-Willyswaggedout](https://github.com/willyswaggedout/Drum-Kit-Designer-By-Willyswaggedout)
+  > Drum Kit Designer - build custom FL Studio drum kits. By @Willyswaggedout
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [phierceweb/logicxkit](https://github.com/phierceweb/logicxkit)
+  > Read and change Logic Pro projects from the command line without opening Logic: tracks, regions, the...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [phierceweb/logicxkit](https://github.com/phierceweb/logicxkit) to [johndpope/logicxkit](https://github.com/johndpope/logicxkit)
+  > Read and change Logic Pro projects from the command line without opening Logic: tracks, regions, the...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [phierceweb/groovebin](https://github.com/phierceweb/groovebin)
+  > MIDI files, note maps and a pattern library in Python: translate drum maps, transform notes, index a...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [phierceweb/groovebin](https://github.com/phierceweb/groovebin) to [johndpope/groovebin](https://github.com/johndpope/groovebin)
+  > MIDI files, note maps and a pattern library in Python: translate drum maps, transform notes, index a...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [drowzeys/keys-DGX-Spark-TP4-Ergo-1.1T-exlr8-K2-K2.5-DSpark-CUDA](https://github.com/drowzeys/keys-DGX-Spark-TP4-Ergo-1.1T-exlr8-K2-K2.5-DSpark-CUDA)
+  > Amazon Ergo 1.1T on 4 DGX Sparks (TP=4): Kindling AI exlr8 K2 (1M context) and K2.5 + DSpark, Tensor...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [drowzeys/keys-DGX-Spark-TP4-Ergo-1.1T-exlr8-K2-K2.5-DSpark-CUDA](https://github.com/drowzeys/keys-DGX-Spark-TP4-Ergo-1.1T-exlr8-K2-K2.5-DSpark-CUDA) to [johndpope/keys-DGX-Spark-TP4-Ergo-1.1T-exlr8-K2-K2.5-DSpark-CUDA](https://github.com/johndpope/keys-DGX-Spark-TP4-Ergo-1.1T-exlr8-K2-K2.5-DSpark-CUDA)
+  > Amazon Ergo 1.1T on 4 DGX Sparks (TP=4): Kindling AI exlr8 K2 (1M context) and K2.5 + DSpark, Tensor...
 
-### [justaugustus](https://github.com/justaugustus)
-- 🌟 👤 [justaugustus](https://github.com/justaugustus) Starred [bagder/FOSDEM](https://github.com/bagder/FOSDEM)
-  > Advice for FOSDEM attendees
+### [kovyrin](https://github.com/kovyrin)
+- 🌟 👤 [kovyrin](https://github.com/kovyrin) Starred [OjasMor/haven-health](https://github.com/OjasMor/haven-health)
+  > Haven: a private, on-device health companion for your whole family, on your Mac. Free and open sourc...
+
+### [mingrammer](https://github.com/mingrammer)
+- 🌟 👤 [mingrammer](https://github.com/mingrammer) Starred [nexu-io/opengame](https://github.com/nexu-io/opengame)
+  > The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cla...
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [oritera/Cairn](https://github.com/oritera/Cairn)
+  > Cairn is a general-purpose AI state-space search engine, validated first on autonomous penetration t...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [nefarius/nefcon](https://github.com/nefarius/nefcon)
+  > Windows device driver installation and management tool.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [MiroKaku/Musa.Veil](https://github.com/MiroKaku/Musa.Veil)
+  > Collection of undocumented Windows API declarations.
+
+### [namreeb](https://github.com/namreeb)
+- 🍴 👤 [namreeb](https://github.com/namreeb) Forked [wowsims/forever](https://github.com/wowsims/forever) to [namreeb/forever](https://github.com/namreeb/forever)
+  > World of Warcraft Forever simulations.
 
 ### [nikivdev](https://github.com/nikivdev)
-- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [leostera/fatedb](https://github.com/leostera/fatedb)
-  > cloudflare-native graph database
-- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [onejs/team-machine](https://github.com/onejs/team-machine)
-  > Run a fleet of coding agents across your machines
-- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [Rhine-AI-Lab/basil](https://github.com/Rhine-AI-Lab/basil)
-- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [Rhine-AI-Lab/BenchTheWeights](https://github.com/Rhine-AI-Lab/BenchTheWeights)
-- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [jonland82/jacobian-velocity-bounds](https://github.com/jonland82/jacobian-velocity-bounds)
-  > A geometric theory-and-experiments repo showing how deployment risk under covariate drift is governe...
-- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [google/anneal](https://github.com/google/anneal)
-  > Formal verification for Rust programs in Lean 4
-- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole)
-  > A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns.
-- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [noctalia-dev/noctalia](https://github.com/noctalia-dev/noctalia)
-  > A sleek, customizable desktop shell crafted for Wayland.
-- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [magenta/magenta-realtime](https://github.com/magenta/magenta-realtime)
-  > Magenta RealTime: An Open-Weights Live Music Model
-- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [gpui-mbt/gpui.mbt](https://github.com/gpui-mbt/gpui.mbt)
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [madcodelife/jot](https://github.com/madcodelife/jot)
+  > Quick notes and to-dos for macOS: double-press ⌥ to find or jot, plain Markdown files shared with yo...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [Makisuo/bark](https://github.com/Makisuo/bark)
+  > An Arc-style Chromium browser, but designed to support other browser engines in the future, with its...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
+  > The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plu...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [meta-models/meta-model-cookbook](https://github.com/meta-models/meta-model-cookbook)
+  > Developer recipes for Meta Model API — agentic workflows, multi-agent orchestration patterns, and us...
 
-### [ocornut](https://github.com/ocornut)
-- 🌟 👤 [ocornut](https://github.com/ocornut) Starred [leegramling/imguiQtui](https://github.com/leegramling/imguiQtui)
-  > test with vsg imgui and qt ui files
-
-### [rand-tech](https://github.com/rand-tech)
-- 🌟 👤 [rand-tech](https://github.com/rand-tech) Starred [dougallj/applegpu](https://github.com/dougallj/applegpu)
-  > Apple G13 GPU architecture docs and tools
-
-### [realoriginal](https://github.com/realoriginal)
-- 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [maestro-os/maestro](https://github.com/maestro-os/maestro)
-  > Lightweight, Linux-compatible kernel, written in Rust to leverage the safety of the typesystem. Aimi...
-- 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [osmosis-labs/osmosis-rust](https://github.com/osmosis-labs/osmosis-rust)
-  > Rust libraries for osmosis
-- 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [microsoft/oxidizer](https://github.com/microsoft/oxidizer)
-  > Oxidizer is a platform for Rust service development which bridges the gaps in the crate ecosystem to...
-
-### [williballenthin](https://github.com/williballenthin)
-- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [acheron2302/trex-ida](https://github.com/acheron2302/trex-ida)
-
-### [zchee](https://github.com/zchee)
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot)
-  > Honeypots that hack the hacking agent back
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [oxylabs/web-api-mcp](https://github.com/oxylabs/web-api-mcp)
-  > Self-hostable MCP server for the Oxylabs Web API
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [OISF/suricata](https://github.com/OISF/suricata)
-  > Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security M...
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [OpenCTI-Platform/opencti](https://github.com/OpenCTI-Platform/opencti)
-  > Open Cyber Threat Intelligence Platform
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor)
-  > Digging Deeper....
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [dfir-iris/iris-web](https://github.com/dfir-iris/iris-web)
-  > Collaborative Incident Response platform
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma)
-  > Main Sigma Rule Repository
+### [nitrohorse](https://github.com/nitrohorse)
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [aelena/claude-skills](https://github.com/aelena/claude-skills)
+  > Nine Claude Code skills: SEO/GEO auditing, VBA to functional C#, BPMN to specs, repo badges, llms.tx...
 
 
 <!-- nav -->
-[← 2026-12-08](archive/2026/12/08.md)
+[← 2026-12-09](archive/2026/12/09.md)
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-09 13:49:16 UTC*
+*Last updated at 2026-12-10 04:44:50 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
