@@ -1,97 +1,102 @@
-# Daily GitHub Activity (2026-12-14)
+# Daily GitHub Activity (2026-12-15)
 
 <!-- nav -->
-[← 2026-12-13](archive/2026/12/13.md)
+[← 2026-12-14](archive/2026/12/14.md)
 <!-- /nav -->
 
 Today's public activity from users I follow (plus anyone listed in `custom_users.txt`), updated every 15 minutes.
 
 ## Today's Activity
 
-### [AXDOOMER](https://github.com/AXDOOMER)
-- 🌟 👤 [AXDOOMER](https://github.com/AXDOOMER) Starred [Sunshinin11/Driver-2-N64](https://github.com/Sunshinin11/Driver-2-N64)
-  > Native Nintendo 64 port of Driver 2: The Wheelman Is Back (REDRIVER2 decompilation + libdragon SDK).
-- 🍴 👤 [AXDOOMER](https://github.com/AXDOOMER) Forked [n64brew/realitydevkit](https://github.com/n64brew/realitydevkit) to [AXDOOMER/libdragon](https://github.com/AXDOOMER/libdragon)
-  > Open source library for N64 development.
+### [Gcenx](https://github.com/Gcenx)
+- 🌟 👤 [Gcenx](https://github.com/Gcenx) Starred [Project-Holon/eidos](https://github.com/Project-Holon/eidos)
+  > Native PC port of Pokemon Black and White, built on aletheia
 
-### [GrandpaGameHacker](https://github.com/GrandpaGameHacker)
-- 🌟 👤 [GrandpaGameHacker](https://github.com/GrandpaGameHacker) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
-  > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
-
-### [dlubarov](https://github.com/dlubarov)
-- 🌟 👤 [dlubarov](https://github.com/dlubarov) Starred [DandanITman/Nations-Reforged](https://github.com/DandanITman/Nations-Reforged)
-  > Free, open-source browser RTS. Build cities, trade and command armies through five ages. Play instan...
-
-### [gamous](https://github.com/gamous)
-- 🌟 👤 [gamous](https://github.com/gamous) Starred [valeria-org/taroo](https://github.com/valeria-org/taroo)
-  > An experimental proof-of-concept LLVM recompiler for architectura
-
-### [hsiafan](https://github.com/hsiafan)
-- 🌟 👤 [hsiafan](https://github.com/hsiafan) Starred [astral-sh/python-build-standalone](https://github.com/astral-sh/python-build-standalone)
-  > Produce redistributable builds of Python
-- 🌟 👤 [hsiafan](https://github.com/hsiafan) Starred [Liubsyy/M3U8Quicker](https://github.com/Liubsyy/M3U8Quicker)
-  > 跨平台HLS(M3U8格式)/DASH/MP4视频下载器和直播录制器，支持多线程下载、断点续传、边下边播、AES解密、浏览器自动扫描地址一键下载。A cross-platform video down...
-
-### [illnyang](https://github.com/illnyang)
-- 🌟 👤 [illnyang](https://github.com/illnyang) Starred [shader-slang/slang](https://github.com/shader-slang/slang)
-  > Making it easier to work with shaders
+### [Xyl2k](https://github.com/Xyl2k)
+- 🌟 👤 [Xyl2k](https://github.com/Xyl2k) Starred [phracker/f0ntbin](https://github.com/phracker/f0ntbin)
+  > A repository of oldskool dos / amiga cracktro scroller fonts, ripped and converted to .png
 
 ### [johndpope](https://github.com/johndpope)
-- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [SeanDolan0/splitscore](https://github.com/SeanDolan0/splitscore)
-  > Separate any audio file into six stems, then transcribe the interesting ones to MIDI — local web con...
-- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [SeanDolan0/splitscore](https://github.com/SeanDolan0/splitscore) to [johndpope/splitscore](https://github.com/johndpope/splitscore)
-  > Separate any audio file into six stems, then transcribe the interesting ones to MIDI — local web con...
-- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [pytraveler/ACE-Music-V1-Flash-ComfyUI](https://github.com/pytraveler/ACE-Music-V1-Flash-ComfyUI)
-  > Local ACE Music V1 Flash generation,  with a piano-roll score editor, covers, vocal separation, MIDI...
-- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [pytraveler/ACE-Music-V1-Flash-ComfyUI](https://github.com/pytraveler/ACE-Music-V1-Flash-ComfyUI) to [johndpope/ACE-Music-V1-Flash-ComfyUI](https://github.com/johndpope/ACE-Music-V1-Flash-ComfyUI)
-  > Local ACE Music V1 Flash generation,  with a piano-roll score editor, covers, vocal separation, MIDI...
-- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [directedbykobyperez/ACE-Music-V1-Flash-LoRA-Trainer](https://github.com/directedbykobyperez/ACE-Music-V1-Flash-LoRA-Trainer)
-  > A web-based LoRA trainer for ACE Music V1 Flash with dataset management, automatic preprocessing, lo...
-- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [directedbykobyperez/ACE-Music-V1-Flash-LoRA-Trainer](https://github.com/directedbykobyperez/ACE-Music-V1-Flash-LoRA-Trainer) to [johndpope/ACE-Music-V1-Flash-LoRA-Trainer](https://github.com/johndpope/ACE-Music-V1-Flash-LoRA-Trainer)
-  > A web-based LoRA trainer for ACE Music V1 Flash with dataset management, automatic preprocessing, lo...
-- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [zou-group/humanlm](https://github.com/zou-group/humanlm)
-  > HumanLM: Simulating Users with State Alignment Beats Response Imitation
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [neumosys/neume-singer-flash](https://github.com/neumosys/neume-singer-flash)
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [PCAssistSoftware/Citraia](https://github.com/PCAssistSoftware/Citraia)
+  > Lemon Rind - Local AI Agent for Lemonade
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [PCAssistSoftware/Citraia](https://github.com/PCAssistSoftware/Citraia) to [johndpope/Citraia](https://github.com/johndpope/Citraia)
+  > Lemon Rind - Local AI Agent for Lemonade
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [ShaoDingBao/ComfyUI-MoBack](https://github.com/ShaoDingBao/ComfyUI-MoBack)
+  > Official ComfyUI nodes for MoBack-Turbo. Replace video backgrounds and relight subjects in 4 steps w...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [ShaoDingBao/ComfyUI-MoBack](https://github.com/ShaoDingBao/ComfyUI-MoBack) to [johndpope/ComfyUI-MoBack](https://github.com/johndpope/ComfyUI-MoBack)
+  > Official ComfyUI nodes for MoBack-Turbo. Replace video backgrounds and relight subjects in 4 steps w...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [Enntity/sparklive](https://github.com/Enntity/sparklive) to [johndpope/sparklive](https://github.com/johndpope/sparklive)
+  > SparkLive — Open-source real-time voice & video avatar stack powered by Glitter on NVIDIA DGX Spark ...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [amirmushichge/anime-game-builder](https://github.com/amirmushichge/anime-game-builder)
+  > A Codex skill for playable 3D anime towns. Art direction, lighting, camera and playtesting from Shio...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [amirmushichge/anime-game-builder](https://github.com/amirmushichge/anime-game-builder) to [johndpope/anime-game-builder](https://github.com/johndpope/anime-game-builder)
+  > A Codex skill for playable 3D anime towns. Art direction, lighting, camera and playtesting from Shio...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [MinghaoFu/lewam](https://github.com/MinghaoFu/lewam)
+  > LeWAM: End-to-End World and Action Modeling with JEPAs
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [Eddycrack864/UVR5-UI](https://github.com/Eddycrack864/UVR5-UI)
+  > Ultimate Vocal Remover 5 with Gradio UI. Separate an audio file into various stems, using multiple m...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [Illyism/seo-skills](https://github.com/Illyism/seo-skills)
+  > 32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SEO, Google ...
 
-### [lgastako](https://github.com/lgastako)
-- 🌟 👤 [lgastako](https://github.com/lgastako) Starred [drshade/kyyn-v2](https://github.com/drshade/kyyn-v2)
+### [laurci](https://github.com/laurci)
+- 🌟 👤 [laurci](https://github.com/laurci) Starred [boxd-sh/virtax](https://github.com/boxd-sh/virtax)
+  > Fully integrated, and performance focused virtualization platform. Fast microVMs with orchestration,...
 
-### [medikoo](https://github.com/medikoo)
-- 🌟 👤 [medikoo](https://github.com/medikoo) Starred [medikoo/github-actions-workflows](https://github.com/medikoo/github-actions-workflows)
-  > Reusable GitHub Actions Workflows
+### [luc-tielen](https://github.com/luc-tielen)
+- 🌟 👤 [luc-tielen](https://github.com/luc-tielen) Starred [ratatui/ratatui](https://github.com/ratatui/ratatui)
+  > A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs
+- 🌟 👤 [luc-tielen](https://github.com/luc-tielen) Starred [dragonsec-ai/ArchUnitRust](https://github.com/dragonsec-ai/ArchUnitRust)
+  > Architecture testing for Rust. Part of ArchUnitEverything.
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+  > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th...
+
+### [myusuf3](https://github.com/myusuf3)
+- 🌟 👤 [myusuf3](https://github.com/myusuf3) Starred [totemkeys/sigil](https://github.com/totemkeys/sigil)
+  > high-entropy password, passphrase, and token generator built for modern workflows.
+
+### [nikivdev](https://github.com/nikivdev)
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [ismnoiet/repgem-catalog](https://github.com/ismnoiet/repgem-catalog)
+  > A catalog of polished mobile drop-in packages and interactions, ready to use now, with full source.
 
 ### [nitrohorse](https://github.com/nitrohorse)
-- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [Louistuis/thermal-map](https://github.com/Louistuis/thermal-map)
-  > Live thermal camera view of all 205 temperature sensors inside a MacBook Air M3, with a heat-conduct...
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [Gradiated/grad](https://github.com/Gradiated/grad)
+  > Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune)
+  > OpenCode (Rune) desktop client and embeddable Rune session crates
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [BerriAI/litellm](https://github.com/BerriAI/litellm)
+  > The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) ...
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill)
 
-### [sbycrosz](https://github.com/sbycrosz)
-- 🌟 👤 [sbycrosz](https://github.com/sbycrosz) Starred [Visual-Regression-Tracker/Visual-Regression-Tracker](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker)
-  > Backend and Frontend application for tracking differences via image comparison
+### [paddymul](https://github.com/paddymul)
+- 🌟 👤 [paddymul](https://github.com/paddymul) Starred [eval-exec/neomacs](https://github.com/eval-exec/neomacs)
+  > NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern d...
 
-### [shazow](https://github.com/shazow)
-- 🌟 👤 [shazow](https://github.com/shazow) Starred [lstoll/keychain](https://github.com/lstoll/keychain)
-  > Pure-go macOS Keychain Library
-- 🌟 👤 [shazow](https://github.com/shazow) Starred [ebitengine/purego](https://github.com/ebitengine/purego)
-  > A library for calling C functions from Go without Cgo
+### [tarekziade](https://github.com/tarekziade)
+- 🍴 👤 [tarekziade](https://github.com/tarekziade) Forked [safetensors/safetensors](https://github.com/safetensors/safetensors) to [tarekziade/safetensors](https://github.com/tarekziade/safetensors)
+  > Simple, safe way to store and distribute tensors
 
-### [tlepoint](https://github.com/tlepoint)
-- 🌟 👤 [tlepoint](https://github.com/tlepoint) Starred [davedx/mlx-tachyon](https://github.com/davedx/mlx-tachyon)
-  > Faster matrix multiplication on modern Apple hardware, up to +211% speedup over default Metal kernel
+### [thomasdarimont](https://github.com/thomasdarimont)
+- 🌟 👤 [thomasdarimont](https://github.com/thomasdarimont) Starred [engity-com/bifroest](https://github.com/engity-com/bifroest)
+  > SSH server and gateway for standard SSH clients: OIDC Device Authorization, Docker/Kubernetes sessio...
 
-### [tuhdo](https://github.com/tuhdo)
-- 🌟 👤 [tuhdo](https://github.com/tuhdo) Starred [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
-  > Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on ...
+### [xyproto](https://github.com/xyproto)
+- 🌟 👤 [xyproto](https://github.com/xyproto) Starred [widelands/widelands](https://github.com/widelands/widelands)
+  > Widelands is a free, open source real-time strategy game with singleplayer campaigns and a multiplay...
 
-### [zakkak](https://github.com/zakkak)
-- 🍴 👤 [zakkak](https://github.com/zakkak) Forked [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate) to [zakkak/firstmate](https://github.com/zakkak/firstmate)
-  > Talk to one agent. Ship with a crew.
+### [zchee](https://github.com/zchee)
+- 🌟 👤 [zchee](https://github.com/zchee) Starred [tailscale/tailscale-skill](https://github.com/tailscale/tailscale-skill)
+  > Skills for teaching agents how to use and build on the Tailscale platform.
 
 
 <!-- nav -->
-[← 2026-12-13](archive/2026/12/13.md)
+[← 2026-12-14](archive/2026/12/14.md)
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-14 14:58:48 UTC*
+*Last updated at 2026-12-15 11:49:00 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
