@@ -25,9 +25,17 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [Ucas-HaoranWei](https://github.com/Ucas-HaoranWei) Starred [ernie-research/Unlimited-SVG-Bench](https://github.com/ernie-research/Unlimited-SVG-Bench)
   > A benchmark for image-to-SVG generation with 500 reference images and 22,796 scored visual checks.
 
+### [andris9](https://github.com/andris9)
+- 🍴 👤 [andris9](https://github.com/andris9) Forked [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) to [andris9/winget-pkgs](https://github.com/andris9/winget-pkgs)
+  > The Microsoft community Windows Package Manager manifest repository
+
 ### [artem](https://github.com/artem)
 - 🌟 👤 [artem](https://github.com/artem) Starred [intrinsic-ai/icon-shared-memory](https://github.com/intrinsic-ai/icon-shared-memory)
   > The shared-memory IPC layer and real-time utilities used by Intrinsic's real-time control framework ...
+
+### [dthree](https://github.com/dthree)
+- 🌟 👤 [dthree](https://github.com/dthree) Starred [saadkamal/opensky](https://github.com/saadkamal/opensky)
+  > The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto...
 
 ### [fengjixuchui](https://github.com/fengjixuchui)
 - 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) to [fengjixuchui/hotd0g](https://github.com/fengjixuchui/hotd0g)
@@ -49,6 +57,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Open-source AI video dubbing: translate any video into 600+ languages in the original voices. Runs l...
 - 🌟 👤 [johndpope](https://github.com/johndpope) Starred [nik1t7n/overtone](https://github.com/nik1t7n/overtone)
   > like vibe coding, but for music
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [ludocomito/platonic-self-refinement](https://github.com/ludocomito/platonic-self-refinement)
+  > Distilling in-context factual recall into a single closed-form orthogonal rotation.
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [ludocomito/platonic-self-refinement](https://github.com/ludocomito/platonic-self-refinement) to [johndpope/platonic-self-refinement](https://github.com/johndpope/platonic-self-refinement)
+  > Distilling in-context factual recall into a single closed-form orthogonal rotation.
 
 ### [kovyrin](https://github.com/kovyrin)
 - 🌟 👤 [kovyrin](https://github.com/kovyrin) Starred [nanocodexyz/nanocode](https://github.com/nanocodexyz/nanocode)
@@ -57,18 +69,6 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [lgastako](https://github.com/lgastako)
 - 🌟 👤 [lgastako](https://github.com/lgastako) Starred [castor639/airglide](https://github.com/castor639/airglide)
   > Open Source Skydive
-
-### [mrexodia](https://github.com/mrexodia)
-- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [ashhart/TensorFold](https://github.com/ashhart/TensorFold) to [hademarus/TensorFold](https://github.com/hademarus/TensorFold)
-  > LLM Inference Engine for Metal, CUDA and Vulkan.
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [jcpsimmons/cve-redteam-lab](https://github.com/jcpsimmons/cve-redteam-lab)
-  > Local Docker lab: an LLM attacks old, patched CVEs (Struts/Equifax, Apache 2.4.49). Vulnerable vs pa...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [sojufx/Qwen4-35B-A3B-NVFP4-DGX-Spark-Recipe](https://github.com/sojufx/Qwen4-35B-A3B-NVFP4-DGX-Spark-Recipe)
-  > Qwen4-35B-A3B NVFP4 + DFlash2 on one DGX Spark (GB10): 259 tok/s single, 685 tok/s at 4 (sparkDash)....
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Edge0-AI/Edge0](https://github.com/Edge0-AI/Edge0)
-  > Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights,...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shinh/elvm](https://github.com/shinh/elvm)
-  > EsoLangVM Compiler Infrastructure
 
 ### [nikivdev](https://github.com/nikivdev)
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [ChrisG777/dissociated-reasoning](https://github.com/ChrisG777/dissociated-reasoning)
@@ -81,10 +81,28 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > ** hardware-accelerated brainfuck **
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [Kevin-Liu-01/Jarhead](https://github.com/Kevin-Liu-01/Jarhead)
   > A voice assistant that uses your Mac for you. Say "jarhead" and GPT-Live-1 listens; a brain you alre...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [egolearn/egolearn](https://github.com/egolearn/egolearn)
+  > Learning from egocentric video streams: streaming SSL, continual learning, replay, memory, and video...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [agentic-learning-ai-lab/adajepa](https://github.com/agentic-learning-ai-lab/adajepa)
+  > Official code for AdaJEPA: An Adaptive Latent World Model
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [Gradiated/grad](https://github.com/Gradiated/grad)
+  > Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [zeronsh/zgx](https://github.com/zeronsh/zgx)
+  > Retained Rust GUI framework with fine-grained updates for Linux and macOS
+
+### [nitrohorse](https://github.com/nitrohorse)
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [saadkamal/opensky](https://github.com/saadkamal/opensky)
+  > The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto...
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [ai-openshell/openshell](https://github.com/ai-openshell/openshell)
+  > OpenShell is the safe, private runtime for autonomous AI agents.
 
 ### [pims](https://github.com/pims)
 - 🌟 👤 [pims](https://github.com/pims) Starred [Azzurriii/egron](https://github.com/Azzurriii/egron)
   > An open source application firewall and network monitor for macOS.
+
+### [shazow](https://github.com/shazow)
+- 🌟 👤 [shazow](https://github.com/shazow) Starred [smithersai/apron-client-factory](https://github.com/smithersai/apron-client-factory)
+  > Generate native Swift and Rust Apron chat clients with a local agent skill and Smithers.
 
 ### [spotlightishere](https://github.com/spotlightishere)
 - 🌟 👤 [spotlightishere](https://github.com/spotlightishere) Starred [harfbuzz/harfrust](https://github.com/harfbuzz/harfrust)
@@ -99,28 +117,16 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, ...
 - 🌟 👤 [thomasdarimont](https://github.com/thomasdarimont) Starred [doorkeeper-gem/doorkeeper](https://github.com/doorkeeper-gem/doorkeeper)
   > Doorkeeper is an OAuth 2 provider for Ruby on Rails / Grape.
+- 🚀 👤 [thomasdarimont](https://github.com/thomasdarimont) Made [easyssf/easyssf-ruby](https://github.com/easyssf/easyssf-ruby) public
+  > Building blocks for the OpenID Shared Signals Framework (SSF) for Ruby based Apps
 
 ### [vertical-blank](https://github.com/vertical-blank)
 - 🌟 👤 [vertical-blank](https://github.com/vertical-blank) Starred [crazyriddler/xbased](https://github.com/crazyriddler/xbased)
   > xbased is an original Xbox emulator for Windows and Linux, developed by crazyriddler.
 
-### [zchee](https://github.com/zchee)
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [markmini1234/ARTEX-Ultra](https://github.com/markmini1234/ARTEX-Ultra)
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)
-  > Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software —...
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [MehaanM/Operation-Phantom32](https://github.com/MehaanM/Operation-Phantom32)
-  > All-in-one ESP32 wireless security firmware. WiFi deauth, BLE attacks, AirTag scanning, skimmer dete...
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [dario-codes/dario](https://github.com/dario-codes/dario)
-  > Drop-in Claude Code CLI in Rust. Faster startup, up to 5.1x less memory, zero telemetry.
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [facebookresearch/code-proof](https://github.com/facebookresearch/code-proof)
-  > Agentic skill that find bugs in real code with Lean 4, and prove their absence in C
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [huggingface/harnesses](https://github.com/huggingface/harnesses)
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [huggingface/xet-core](https://github.com/huggingface/xet-core)
-  > xet client tech, used in huggingface_hub
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)
-  > Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powere...
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [chu0119/pojun-skill](https://github.com/chu0119/pojun-skill)
-  > Pojun 方法论蒸馏成的可移植 Agent Skill：三视角协议 + 三账本证据纪律 + L1-L4 证据分级 + 四层安全护栏 + SRC 打法速查，任意 AI Agent 即装即用 | Poj...
+### [zdmytriv](https://github.com/zdmytriv)
+- 🌟 👤 [zdmytriv](https://github.com/zdmytriv) Starred [yagizdo/standlock](https://github.com/yagizdo/standlock)
+  > A macOS menu bar app that blocks your screen when it's time to stand up. Three enforcement levels: s...
 
 
 <!-- nav -->
@@ -128,7 +134,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-16 16:23:25 UTC*
+*Last updated at 2026-12-16 23:16:08 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
