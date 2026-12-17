@@ -43,6 +43,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [aalhour](https://github.com/aalhour) Starred [fundspec/fundspec](https://github.com/fundspec/fundspec)
   > FundSpec is an open standard for publishing investment criteria so AI agents can match founders with...
 
+### [artem](https://github.com/artem)
+- 🌟 👤 [artem](https://github.com/artem) Starred [restatedev/restate](https://github.com/restatedev/restate)
+  > Restate is the platform for building resilient applications that tolerate all infrastructure faults ...
+
 ### [asalih](https://github.com/asalih)
 - 🌟 👤 [asalih](https://github.com/asalih) Starred [storytold/craft-anything](https://github.com/storytold/craft-anything)
   > Craft Anything: understand how any software works, and craft your own.
@@ -58,6 +62,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [h2non](https://github.com/h2non)
 - 🌟 👤 [h2non](https://github.com/h2non) Starred [worldwidelaw/legal-sources](https://github.com/worldwidelaw/legal-sources)
   > Open-source collection scripts for open legal data from 110+ countries maintained by the Legal Data ...
+- 🌟 👤 [h2non](https://github.com/h2non) Starred [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
+  > A coding-agent skill for multi-phase security audits with independently verified, machine-readable f...
 
 ### [hsiafan](https://github.com/hsiafan)
 - 🌟 👤 [hsiafan](https://github.com/hsiafan) Starred [zed-industries/gpui](https://github.com/zed-industries/gpui)
@@ -84,10 +90,28 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Training and Inference code of SoundReactor
 - 🍴 👤 [johndpope](https://github.com/johndpope) Forked [SonyResearch/soundreactor](https://github.com/SonyResearch/soundreactor) to [johndpope/soundreactor](https://github.com/johndpope/soundreactor)
   > Training and Inference code of SoundReactor
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [facebookresearch/DeFormer](https://github.com/facebookresearch/DeFormer)
+  > Music Source Separation
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [facebookresearch/DeFormer](https://github.com/facebookresearch/DeFormer) to [johndpope/DeFormer](https://github.com/johndpope/DeFormer)
+  > Music Source Separation
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [alesha-pro/weird-silicon](https://github.com/alesha-pro/weird-silicon)
+  > Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [tianlaiyinge/cinematic-video-master](https://github.com/tianlaiyinge/cinematic-video-master)
+  > 电影级 AI 视频创作 Skill | Ultra-realistic portraits, cinematic landscapes and professional camera storytel...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [alesha-pro/weird-silicon](https://github.com/alesha-pro/weird-silicon) to [johndpope/weird-silicon](https://github.com/johndpope/weird-silicon)
+  > Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0...
+
+### [kovyrin](https://github.com/kovyrin)
+- 🍴 👤 [kovyrin](https://github.com/kovyrin) Forked [omacom/omarchy](https://github.com/omacom/omarchy) to [kovyrin/omarchy](https://github.com/kovyrin/omarchy)
+  > Beautiful, Modern & Opinionated Linux
 
 ### [luc-tielen](https://github.com/luc-tielen)
 - 🌟 👤 [luc-tielen](https://github.com/luc-tielen) Starred [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)
   > The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Win...
+
+### [mbr](https://github.com/mbr)
+- 🚀 👤 [mbr](https://github.com/mbr) Made [mbr/yeet](https://github.com/mbr/yeet) public
+  > An alternative command-line client for Rustypaste
 
 ### [mingrammer](https://github.com/mingrammer)
 - 🌟 👤 [mingrammer](https://github.com/mingrammer) Starred [maxliebscher/animaJS](https://github.com/maxliebscher/animaJS)
@@ -108,18 +132,40 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > An accessible, light-weight, cross-platform ebook and document reader.
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [n0-computer/dumbpipe](https://github.com/n0-computer/dumbpipe)
   > Unix pipes between devices
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [mariusae/apex](https://github.com/mariusae/apex)
+  > now I have become apex, multiplexor of all
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [defilantech/metal-virtio](https://github.com/defilantech/metal-virtio)
+  > Metal GPU compute for Linux VMs, containers and Kubernetes pods on Apple silicon: a virtio-gpu devic...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [lotar/dunno-engine](https://github.com/lotar/dunno-engine)
+  > DUNNO Engine (Deep Unified Neural Network Optimizer) — High-throughput local LLM inference across CU...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [skild-ai/steel-metal](https://github.com/skild-ai/steel-metal)
+  > The Steel rigid-body solver on Metal, for Apple silicon
 
 ### [pron](https://github.com/pron)
 - 🌟 👤 [pron](https://github.com/pron) Starred [Netflix/jist](https://github.com/Netflix/jist)
   > Source aware symbol search for Java classes
 
+### [shazow](https://github.com/shazow)
+- 🌟 👤 [shazow](https://github.com/shazow) Starred [pithings/wland](https://github.com/pithings/wland)
+  > 🪟 Wayland apps, composited in the browser: a Wayland compositor in WebAssembly.
+
+### [sk-](https://github.com/sk-)
+- 🌟 👤 [sk-](https://github.com/sk-) Starred [faabsen/aqara-e1-local](https://github.com/faabsen/aqara-e1-local)
+  > Root the Aqara Camera E1 and control everything from Home Assistant over MQTT
+
+### [sssionggg](https://github.com/sssionggg)
+- 🌟 👤 [sssionggg](https://github.com/sssionggg) Starred [sheprd-labs/sheprd](https://github.com/sheprd-labs/sheprd)
+  > Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessio...
+- 🍴 👤 [sssionggg](https://github.com/sssionggg) Forked [pingdotgg/t3code](https://github.com/pingdotgg/t3code) to [sssionggg/t3code](https://github.com/sssionggg/t3code)
+  > The best way to control Claude Code, Codex and more from any computer or phone
+
 ### [thomasdarimont](https://github.com/thomasdarimont)
 - 🌟 👤 [thomasdarimont](https://github.com/thomasdarimont) Starred [wehnsdaefflae/llmsectest](https://github.com/wehnsdaefflae/llmsectest)
   > Attacks your running LLM app and tells you what got out. The OWASP LLM Top 10 as a pytest plugin, wi...
+- 🌟 👤 [thomasdarimont](https://github.com/thomasdarimont) Starred [coursera/coursera-labs](https://github.com/coursera/coursera-labs)
 
-### [trieu](https://github.com/trieu)
-- 🌟 👤 [trieu](https://github.com/trieu) Starred [skaiworldwide-oss/agensgraph](https://github.com/skaiworldwide-oss/agensgraph)
-  > AgensGraph, a high performance transactional graph database based on PostgreSQL
+### [tspannhw](https://github.com/tspannhw)
+- 🌟 👤 [tspannhw](https://github.com/tspannhw) Starred [Snowflake-Labs/avalanchebench](https://github.com/Snowflake-Labs/avalanchebench)
 
 ### [zchee](https://github.com/zchee)
 - 🌟 👤 [zchee](https://github.com/zchee) Starred [goccy/go-linux](https://github.com/goccy/go-linux)
@@ -134,6 +180,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Claude Code mod for mandatory, verified DAG workflows of subagents with a live DAG pane
 - 🌟 👤 [zchee](https://github.com/zchee) Starred [YeonwooSung/my-claude-code-mods](https://github.com/YeonwooSung/my-claude-code-mods)
   > Custom Claude Code Mods that I need
+- 🌟 👤 [zchee](https://github.com/zchee) Starred [longbridge/nsh](https://github.com/longbridge/nsh)
+  > Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in ...
 
 
 <!-- nav -->
@@ -141,7 +189,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-17 16:58:53 UTC*
+*Last updated at 2026-12-17 20:56:24 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
