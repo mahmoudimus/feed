@@ -15,6 +15,14 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Contains the source and binary for the version of KosmicKrisp that is distributed with the Vulkan SD...
 - 🌟 👤 [Gcenx](https://github.com/Gcenx) Starred [CaptainLegbreak/Iblis-64](https://github.com/CaptainLegbreak/Iblis-64)
 
+### [HarukaMa](https://github.com/HarukaMa)
+- 🍴 👤 [HarukaMa](https://github.com/HarukaMa) Forked [AlkaidLab/foundation-sunshine](https://github.com/AlkaidLab/foundation-sunshine) to [HarukaMa/foundation-sunshine](https://github.com/HarukaMa/foundation-sunshine)
+  > Sunshine fork: an enhanced sunshine, a self-hosted game streaming host for Moonlight with HDR10/HDR ...
+
+### [Midi12](https://github.com/Midi12)
+- 🌟 👤 [Midi12](https://github.com/Midi12) Starred [fzakaria/borrir](https://github.com/fzakaria/borrir)
+  > A borrow checker, zero-libc stdlib, and bitcode package manager for raw LLVM IR
+
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)
@@ -28,6 +36,13 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [Stanzilla](https://github.com/Stanzilla) Starred [benlesh/apple-finder-sucks](https://github.com/benlesh/apple-finder-sucks)
   > Apple Finder Sucks - So I made my own that sucks a little less.
 
+### [ThomasVitale](https://github.com/ThomasVitale)
+- 🌟 👤 [ThomasVitale](https://github.com/ThomasVitale) Starred [spring-projects-experimental/spring-ai-ingestion](https://github.com/spring-projects-experimental/spring-ai-ingestion)
+
+### [aalhour](https://github.com/aalhour)
+- 🌟 👤 [aalhour](https://github.com/aalhour) Starred [fundspec/fundspec](https://github.com/fundspec/fundspec)
+  > FundSpec is an open standard for publishing investment criteria so AI agents can match founders with...
+
 ### [asalih](https://github.com/asalih)
 - 🌟 👤 [asalih](https://github.com/asalih) Starred [storytold/craft-anything](https://github.com/storytold/craft-anything)
   > Craft Anything: understand how any software works, and craft your own.
@@ -35,6 +50,14 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [fengjixuchui](https://github.com/fengjixuchui)
 - 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [SoyBeanMilkx/KernelTrace](https://github.com/SoyBeanMilkx/KernelTrace) to [fengjixuchui/KernelTrace](https://github.com/fengjixuchui/KernelTrace)
   > High-performance ARM64 instruction-level tracer for Android powered by KernelPatch.
+
+### [gtker](https://github.com/gtker)
+- 🌟 👤 [gtker](https://github.com/gtker) Starred [mserajnik/vmangos-deploy](https://github.com/mserajnik/vmangos-deploy)
+  > A Docker setup for VMaNGOS with prebuilt images for all supported client versions
+
+### [h2non](https://github.com/h2non)
+- 🌟 👤 [h2non](https://github.com/h2non) Starred [worldwidelaw/legal-sources](https://github.com/worldwidelaw/legal-sources)
+  > Open-source collection scripts for open legal data from 110+ countries maintained by the Legal Data ...
 
 ### [hsiafan](https://github.com/hsiafan)
 - 🌟 👤 [hsiafan](https://github.com/hsiafan) Starred [zed-industries/gpui](https://github.com/zed-industries/gpui)
@@ -57,6 +80,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > NAM DSP on the Web
 - 🌟 👤 [johndpope](https://github.com/johndpope) Starred [icecc/icecream](https://github.com/icecc/icecream)
   > Distributed compiler with a central scheduler to share build load
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [SonyResearch/soundreactor](https://github.com/SonyResearch/soundreactor)
+  > Training and Inference code of SoundReactor
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [SonyResearch/soundreactor](https://github.com/SonyResearch/soundreactor) to [johndpope/soundreactor](https://github.com/johndpope/soundreactor)
+  > Training and Inference code of SoundReactor
 
 ### [luc-tielen](https://github.com/luc-tielen)
 - 🌟 👤 [luc-tielen](https://github.com/luc-tielen) Starred [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)
@@ -77,6 +104,18 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto...
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [azakhary/humanoit](https://github.com/azakhary/humanoit)
   > Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment des...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [trypsynth/paperback](https://github.com/trypsynth/paperback)
+  > An accessible, light-weight, cross-platform ebook and document reader.
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [n0-computer/dumbpipe](https://github.com/n0-computer/dumbpipe)
+  > Unix pipes between devices
+
+### [pron](https://github.com/pron)
+- 🌟 👤 [pron](https://github.com/pron) Starred [Netflix/jist](https://github.com/Netflix/jist)
+  > Source aware symbol search for Java classes
+
+### [thomasdarimont](https://github.com/thomasdarimont)
+- 🌟 👤 [thomasdarimont](https://github.com/thomasdarimont) Starred [wehnsdaefflae/llmsectest](https://github.com/wehnsdaefflae/llmsectest)
+  > Attacks your running LLM app and tells you what got out. The OWASP LLM Top 10 as a pytest plugin, wi...
 
 ### [trieu](https://github.com/trieu)
 - 🌟 👤 [trieu](https://github.com/trieu) Starred [skaiworldwide-oss/agensgraph](https://github.com/skaiworldwide-oss/agensgraph)
@@ -85,6 +124,16 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [zchee](https://github.com/zchee)
 - 🌟 👤 [zchee](https://github.com/zchee) Starred [goccy/go-linux](https://github.com/goccy/go-linux)
   > A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs a...
+- 🌟 👤 [zchee](https://github.com/zchee) Starred [Continuum-AI-Corp/orcarouter-tools-skills](https://github.com/Continuum-AI-Corp/orcarouter-tools-skills)
+  > Connect AI agents to 1,400+ APIs across search, social, SEO, finance, and more. Automatic tool disco...
+- 🌟 👤 [zchee](https://github.com/zchee) Starred [Continuum-AI-Corp/scuttle](https://github.com/Continuum-AI-Corp/scuttle)
+  > Tiny post-quantum encryption for sensitive data. Write-only by design. ML-KEM-768 + X25519 + AES-256...
+- 🌟 👤 [zchee](https://github.com/zchee) Starred [Continuum-AI-Corp/Orca-AI-Incident-Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive)
+  > An open database of real-world AI agent incidents.
+- 🌟 👤 [zchee](https://github.com/zchee) Starred [HyunjunJeon/claude-workflow-mods](https://github.com/HyunjunJeon/claude-workflow-mods)
+  > Claude Code mod for mandatory, verified DAG workflows of subagents with a live DAG pane
+- 🌟 👤 [zchee](https://github.com/zchee) Starred [YeonwooSung/my-claude-code-mods](https://github.com/YeonwooSung/my-claude-code-mods)
+  > Custom Claude Code Mods that I need
 
 
 <!-- nav -->
@@ -92,7 +141,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-17 10:39:02 UTC*
+*Last updated at 2026-12-17 16:58:53 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
