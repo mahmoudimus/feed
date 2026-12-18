@@ -15,9 +15,31 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [Stanzilla](https://github.com/Stanzilla)
 - 🌟 👤 [Stanzilla](https://github.com/Stanzilla) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
+### [TomasVotruba](https://github.com/TomasVotruba)
+- 🌟 👤 [TomasVotruba](https://github.com/TomasVotruba) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
 ### [Xe](https://github.com/Xe)
 - 🌟 👤 [Xe](https://github.com/Xe) Starred [Kelsidavis/System7](https://github.com/Kelsidavis/System7)
   > An open-source reimplementation of Apple Macintosh System 7 for modern hardware, bootable via GRUB2/...
+- 🌟 👤 [Xe](https://github.com/Xe) Starred [geomys/sandboxed-step](https://github.com/geomys/sandboxed-step)
+  > A GitHub Action that runs a command in a gVisor sandbox
+
+### [abelsromero](https://github.com/abelsromero)
+- 🍴 👤 [abelsromero](https://github.com/abelsromero) Forked [faulker/ccsm](https://github.com/faulker/ccsm) to [abelsromero/ccsm](https://github.com/abelsromero/ccsm)
+  > Claude Code TUI session manager
+
+### [abreslav](https://github.com/abreslav)
+- 🍴 👤 [abreslav](https://github.com/abreslav) Forked [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) to [abreslav/excalidraw](https://github.com/abreslav/excalidraw)
+  > Virtual whiteboard for sketching hand-drawn like diagrams
+
+### [artem](https://github.com/artem)
+- 🌟 👤 [artem](https://github.com/artem) Starred [mikedanese/riegeli-rs](https://github.com/mikedanese/riegeli-rs)
+
+### [dlubarov](https://github.com/dlubarov)
+- 🚀 👤 [dlubarov](https://github.com/dlubarov) Made [dlubarov/lean-matrix-multiplication](https://github.com/dlubarov/lean-matrix-multiplication) public
+  > Lean 4 proofs of optimal commutative matrix multiplication with inner dimension two and bounds for a...
+- 🌟 👤 [dlubarov](https://github.com/dlubarov) Starred [dlubarov/lean-matrix-multiplication](https://github.com/dlubarov/lean-matrix-multiplication)
+  > Lean 4 proofs of optimal commutative matrix multiplication with inner dimension two and bounds for a...
 
 ### [frol](https://github.com/frol)
 - 🌟 👤 [frol](https://github.com/frol) Starred [DanielOu1208/stardive](https://github.com/DanielOu1208/stardive)
@@ -62,6 +84,13 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [nikivdev](https://github.com/nikivdev)
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [Leonxlnx/Strada](https://github.com/Leonxlnx/Strada)
   > Drive 24 km from an alpine lake to the Italian coast. Three cars, changing weather, time trials and ...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [MetaRocq/Rocq4All](https://github.com/MetaRocq/Rocq4All)
+  > A sound and complete type checker for Lean and Rocq, verified in Rocq
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [lambdaclass/ethrex](https://github.com/lambdaclass/ethrex)
+  > Minimalist, stable, modular, fast, and ZK native implementation of the Ethereum protocol in Rust. L1...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [alpaylan/etna-lean-systemf](https://github.com/alpaylan/etna-lean-systemf)
+  > System F property-based testing workload for Etna (Lean 4; Plausible and Basalt strategies)
 
 ### [nitrohorse](https://github.com/nitrohorse)
 - 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [zed-industries/zed](https://github.com/zed-industries/zed)
@@ -81,25 +110,20 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [pims](https://github.com/pims) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
   > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
 
-### [randombit](https://github.com/randombit)
-- 🌟 👤 [randombit](https://github.com/randombit) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
-  > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
-
 ### [realoriginal](https://github.com/realoriginal)
 - 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [capnproto/capnproto](https://github.com/capnproto/capnproto)
   > Cap'n Proto serialization/RPC system - core tools and C++ library
+- 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [TheManticoreProject/Manticore](https://github.com/TheManticoreProject/Manticore)
+  > A cross platform library to write offensive and defensive security tools in Go
+- 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
+  > ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 
 ### [shazow](https://github.com/shazow)
-- 🌟 👤 [shazow](https://github.com/shazow) Starred [web-casa/divemakeup](https://github.com/web-casa/divemakeup)
-  > Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice...
+- 🌟 👤 [shazow](https://github.com/shazow) Starred [vrypan/apron-server-turnkey](https://github.com/vrypan/apron-server-turnkey)
 
 ### [stepancheg](https://github.com/stepancheg)
 - 🌟 👤 [stepancheg](https://github.com/stepancheg) Starred [JetBrains/youtrack-cli](https://github.com/JetBrains/youtrack-cli)
   > Official command-line client for YouTrack, covering the day-to-day – issues, commands, projects, use...
-
-### [thomasdarimont](https://github.com/thomasdarimont)
-- 🌟 👤 [thomasdarimont](https://github.com/thomasdarimont) Starred [biomejs/biome](https://github.com/biomejs/biome)
-  > A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers format...
 
 ### [zserge](https://github.com/zserge)
 - 🌟 👤 [zserge](https://github.com/zserge) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
@@ -111,7 +135,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-18 17:21:55 UTC*
+*Last updated at 2026-12-18 21:21:49 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
