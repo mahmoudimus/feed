@@ -54,6 +54,22 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [frol](https://github.com/frol) Starred [marselnenaj/tiny-voca-de](https://github.com/marselnenaj/tiny-voca-de)
   > Small German conversational text-to-speech: two voices in 20 MB, 270x real time on a CPU. Built on t...
 
+### [johndpope](https://github.com/johndpope)
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [AcademySoftwareFoundation/OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO)
+  > Open Source API and interchange format for editorial timeline information.
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [realartsbro/continuo](https://github.com/realartsbro/continuo)
+  > Continuo: a film suite plugin for Hermes Agent
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [3merillon/mote](https://github.com/3merillon/mote)
+  > Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [jethac/open-cinema-skills](https://github.com/jethac/open-cinema-skills)
+  > Vendor-neutral MIT Agent Skills for cinema direction, camera craft, character continuity, MiniMax H3...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [jethac/open-cinema-skills](https://github.com/jethac/open-cinema-skills) to [johndpope/open-cinema-skills](https://github.com/johndpope/open-cinema-skills)
+  > Vendor-neutral MIT Agent Skills for cinema direction, camera craft, character continuity, MiniMax H3...
+
+### [juks](https://github.com/juks)
+- 🚀 👤 [juks](https://github.com/juks) Made [mapus-ai/taskus](https://github.com/mapus-ai/taskus) public
+  > taskus — витрина доски задач и качества Mapus на /workshop (план: mapus-ai/mapus#3286)
+
 ### [mbrt](https://github.com/mbrt)
 - 🌟 👤 [mbrt](https://github.com/mbrt) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
@@ -77,6 +93,14 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Open Source Skydive
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [lambda-symbolics/autolith](https://github.com/lambda-symbolics/autolith)
   > Autolith is a human-maximalist self-modifiable general purpose Lisp AI agent
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [joshuaswarren/metal2vk](https://github.com/joshuaswarren/metal2vk)
+  > Compile Metal Shading Language compute kernels to Vulkan SPIR-V (clang C++ for OpenCL + a metal_stdl...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [ashhart/TensorFold](https://github.com/ashhart/TensorFold)
+  > LLM Inference Engine for Metal, CUDA and Vulkan.
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [NVIDIA-NeMo/Switchyard](https://github.com/NVIDIA-NeMo/Switchyard)
+  > Switchyard lets LLM applications route traffic across models and providers while preserving native O...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [NVIDIA/nccl-extensions](https://github.com/NVIDIA/nccl-extensions)
+  > Communication patterns for AI, built on top of NCCL device and host APIs
 
 ### [nitrohorse](https://github.com/nitrohorse)
 - 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [ryadhiprasetya/Namae](https://github.com/ryadhiprasetya/Namae)
@@ -105,6 +129,9 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [stephenlb](https://github.com/stephenlb) Starred [h4nzs/nyx-chat](https://github.com/h4nzs/nyx-chat)
   > Zero-Knowledge E2EE Post-Quantum Messenger. Anonymous architecture, no PII, powered by Signal Protoc...
 
+### [veorq](https://github.com/veorq)
+- 🌟 👤 [veorq](https://github.com/veorq) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
 ### [wl4g](https://github.com/wl4g)
 - 🍴 👤 [wl4g](https://github.com/wl4g) Forked [casdoor/casdoor](https://github.com/casdoor/casdoor) to [wl4g-collect/casdoor](https://github.com/wl4g-collect/casdoor)
   > An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth se...
@@ -123,7 +150,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-19 19:58:48 UTC*
+*Last updated at 2026-12-19 22:45:13 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
