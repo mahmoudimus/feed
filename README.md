@@ -18,26 +18,31 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [P4nda0s](https://github.com/P4nda0s)
 - 🌟 👤 [P4nda0s](https://github.com/P4nda0s) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
+### [drybjed](https://github.com/drybjed)
+- 🌟 👤 [drybjed](https://github.com/drybjed) Starred [john8675309/jauth-releases](https://github.com/john8675309/jauth-releases)
+  > JAuth desktop releases: SSH keys held on your phone
+
+### [fengjixuchui](https://github.com/fengjixuchui)
+- 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [swapgs64/VMPeel](https://github.com/swapgs64/VMPeel) to [fengjixuchui/VMPeel](https://github.com/fengjixuchui/VMPeel)
+  > Autonomus vmp unpacker
+- 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [swapgs64/PatchGuard-Bypass](https://github.com/swapgs64/PatchGuard-Bypass) to [fengjixuchui/PatchGuard-Bypass](https://github.com/fengjixuchui/PatchGuard-Bypass)
+  > Tested on W10 22H2 19045 
+- 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [Shmurkio/FakeHvci](https://github.com/Shmurkio/FakeHvci) to [fengjixuchui/FakeHvci](https://github.com/fengjixuchui/FakeHvci)
+  > PoC Windows kernel driver that modifies CI state to spoof reported HVCI status.
+- 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [Shmurkio/Hvloader-Reversing](https://github.com/Shmurkio/Hvloader-Reversing) to [fengjixuchui/Hvloader-Reversing](https://github.com/fengjixuchui/Hvloader-Reversing)
+  > Reverse-engineering research, reconstructed symbols, structures, and function definitions for Window...
+- 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [Shmurkio/FakeSecureBoot](https://github.com/Shmurkio/FakeSecureBoot) to [fengjixuchui/FakeSecureBoot](https://github.com/fengjixuchui/FakeSecureBoot)
+  > UEFI DXE driver to fake Secure Boot.
+
 ### [frol](https://github.com/frol)
 - 🌟 👤 [frol](https://github.com/frol) Starred [marselnenaj/tiny-voca-de](https://github.com/marselnenaj/tiny-voca-de)
   > Small German conversational text-to-speech: two voices in 20 MB, 270x real time on a CPU. Built on t...
 
-### [johndpope](https://github.com/johndpope)
-- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [jeandejesus/ruah-dance-ai](https://github.com/jeandejesus/ruah-dance-ai)
-  > ruah dance AI - Just Dance-style game with custom choreography using computer vision
-- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [jeandejesus/ruah-dance-ai](https://github.com/jeandejesus/ruah-dance-ai) to [johndpope/ruah-dance-ai](https://github.com/johndpope/ruah-dance-ai)
-  > ruah dance AI - Just Dance-style game with custom choreography using computer vision
-- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [Shotbylu/Super-Mario-in-python](https://github.com/Shotbylu/Super-Mario-in-python)
-  > SuperMario 🏆🎮 A classic Mario-style platformer built with Python and Pygame. Supports four levels (1...
-- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [Shotbylu/Super-Mario-in-python](https://github.com/Shotbylu/Super-Mario-in-python) to [johndpope/Super-Mario-in-python](https://github.com/johndpope/Super-Mario-in-python)
-  > SuperMario 🏆🎮 A classic Mario-style platformer built with Python and Pygame. Supports four levels (1...
-
 ### [mbrt](https://github.com/mbrt)
 - 🌟 👤 [mbrt](https://github.com/mbrt) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [joyzhang14-14/STBLarge](https://github.com/joyzhang14-14/STBLarge)
-  > Advanced SSD-streaming inference engine tuned for running high-precision models on small RAM
+### [mohamed-barakat](https://github.com/mohamed-barakat)
+- 🍴 👤 [mohamed-barakat](https://github.com/mohamed-barakat) Forked [homalg-project/KaroubiEnvelope](https://github.com/homalg-project/KaroubiEnvelope) to [mohamed-barakat/KaroubiEnvelope](https://github.com/mohamed-barakat/KaroubiEnvelope)
 
 ### [nikivdev](https://github.com/nikivdev)
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [eWert-Online/OSnap](https://github.com/eWert-Online/OSnap)
@@ -46,6 +51,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > MTVA-Bench, the Multi-Turn Voice Agent Benchmark: how well an LLM runs a real phone call, scored on ...
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [anomalyco/tear](https://github.com/anomalyco/tear)
   > Deterministic simulation and model-based testing. Verify your code.
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [aidenybai/tla-ts](https://github.com/aidenybai/tla-ts)
+  > Formally verified TypeScript
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [castor639/airglide](https://github.com/castor639/airglide)
+  > Open Source Skydive
 
 ### [pims](https://github.com/pims)
 - 🌟 👤 [pims](https://github.com/pims) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
@@ -53,6 +62,22 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [realoriginal](https://github.com/realoriginal)
 - 🍴 👤 [realoriginal](https://github.com/realoriginal) Forked [build-cpp/cmkr](https://github.com/build-cpp/cmkr) to [realoriginal/cmkr](https://github.com/realoriginal/cmkr)
   > Modern build system based on CMake and TOML.
+- 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [munich-data-engineering/reflect-cpp](https://github.com/munich-data-engineering/reflect-cpp)
+  > A C++20 library for fast serialization, deserialization and validation using reflection. Supports JS...
+
+### [smourier](https://github.com/smourier)
+- 🍴 👤 [smourier](https://github.com/smourier) Forked [MichaelLeeHobbs/awesome-hl7-dicom](https://github.com/MichaelLeeHobbs/awesome-hl7-dicom) to [smourier/awesome-hl7-dicom](https://github.com/smourier/awesome-hl7-dicom)
+  > A curated list of HL7 and DICOM resources, tools, and hard-won field notes for healthcare integratio...
+
+### [stepancheg](https://github.com/stepancheg)
+- 🌟 👤 [stepancheg](https://github.com/stepancheg) Starred [WileyLabs/cloudflare-sts](https://github.com/WileyLabs/cloudflare-sts)
+  > Replace long-lived Cloudflare API tokens in CI/CD with short-lived, narrowly scoped tokens issued fr...
+- 🌟 👤 [stepancheg](https://github.com/stepancheg) Starred [tpde2/tpde](https://github.com/tpde2/tpde)
+  > A fast framework for writing baseline compiler back-ends in C++
+
+### [wl4g](https://github.com/wl4g)
+- 🍴 👤 [wl4g](https://github.com/wl4g) Forked [casdoor/casdoor](https://github.com/casdoor/casdoor) to [wl4g-collect/casdoor](https://github.com/wl4g-collect/casdoor)
+  > An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth se...
 
 
 <!-- nav -->
@@ -60,7 +85,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-19 11:08:02 UTC*
+*Last updated at 2026-12-19 16:08:22 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
