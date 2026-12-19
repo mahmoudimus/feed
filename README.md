@@ -18,9 +18,25 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [P4nda0s](https://github.com/P4nda0s)
 - 🌟 👤 [P4nda0s](https://github.com/P4nda0s) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
+### [ThaumicMekanism](https://github.com/ThaumicMekanism)
+- 🌟 👤 [ThaumicMekanism](https://github.com/ThaumicMekanism) Starred [fastai/fastbook](https://github.com/fastai/fastbook)
+  > The fastai book, published as Jupyter Notebooks
+
+### [Xe](https://github.com/Xe)
+- 🌟 👤 [Xe](https://github.com/Xe) Starred [the-shop/mitnc](https://github.com/the-shop/mitnc)
+  > MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+
+### [dowobeha](https://github.com/dowobeha)
+- 🌟 👤 [dowobeha](https://github.com/dowobeha) Starred [PureSwift/Cacao](https://github.com/PureSwift/Cacao)
+  > Pure Swift Cross-platform SwiftUI implementation (Supports Linux)
+
 ### [drybjed](https://github.com/drybjed)
 - 🌟 👤 [drybjed](https://github.com/drybjed) Starred [john8675309/jauth-releases](https://github.com/john8675309/jauth-releases)
   > JAuth desktop releases: SSH keys held on your phone
+
+### [fangpenlin](https://github.com/fangpenlin)
+- 🌟 👤 [fangpenlin](https://github.com/fangpenlin) Starred [the-shop/mitnc](https://github.com/the-shop/mitnc)
+  > MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
 ### [fengjixuchui](https://github.com/fengjixuchui)
 - 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [swapgs64/VMPeel](https://github.com/swapgs64/VMPeel) to [fengjixuchui/VMPeel](https://github.com/fengjixuchui/VMPeel)
@@ -44,6 +60,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [mohamed-barakat](https://github.com/mohamed-barakat)
 - 🍴 👤 [mohamed-barakat](https://github.com/mohamed-barakat) Forked [homalg-project/KaroubiEnvelope](https://github.com/homalg-project/KaroubiEnvelope) to [mohamed-barakat/KaroubiEnvelope](https://github.com/mohamed-barakat/KaroubiEnvelope)
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Blackfrost-AI/DeepSeek-v4.1-Flash-1214-Derisked-Benchmarks-BFAI](https://github.com/Blackfrost-AI/DeepSeek-v4.1-Flash-1214-Derisked-Benchmarks-BFAI)
+  > Verified UC Berkeley CyberGym Full 1,507 (Level 1) & UIUC CVE-Bench v2.2.0 (zero_day, offline) bench...
+
 ### [nikivdev](https://github.com/nikivdev)
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [eWert-Online/OSnap](https://github.com/eWert-Online/OSnap)
   > OSnap is a snapshot testing tool, which mainly focuses on speed and ease of use.
@@ -55,6 +75,12 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Formally verified TypeScript
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [castor639/airglide](https://github.com/castor639/airglide)
   > Open Source Skydive
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [lambda-symbolics/autolith](https://github.com/lambda-symbolics/autolith)
+  > Autolith is a human-maximalist self-modifiable general purpose Lisp AI agent
+
+### [nitrohorse](https://github.com/nitrohorse)
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [ryadhiprasetya/Namae](https://github.com/ryadhiprasetya/Namae)
+  > Finally, a filename field with room to breathe - MacOS App
 
 ### [pims](https://github.com/pims)
 - 🌟 👤 [pims](https://github.com/pims) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
@@ -75,9 +101,21 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [stepancheg](https://github.com/stepancheg) Starred [tpde2/tpde](https://github.com/tpde2/tpde)
   > A fast framework for writing baseline compiler back-ends in C++
 
+### [stephenlb](https://github.com/stephenlb)
+- 🌟 👤 [stephenlb](https://github.com/stephenlb) Starred [h4nzs/nyx-chat](https://github.com/h4nzs/nyx-chat)
+  > Zero-Knowledge E2EE Post-Quantum Messenger. Anonymous architecture, no PII, powered by Signal Protoc...
+
 ### [wl4g](https://github.com/wl4g)
 - 🍴 👤 [wl4g](https://github.com/wl4g) Forked [casdoor/casdoor](https://github.com/casdoor/casdoor) to [wl4g-collect/casdoor](https://github.com/wl4g-collect/casdoor)
   > An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth se...
+
+### [xeioex](https://github.com/xeioex)
+- 🍴 👤 [xeioex](https://github.com/xeioex) Forked [nginx/nginx-tests](https://github.com/nginx/nginx-tests) to [xeioex/nginx-tests](https://github.com/xeioex/nginx-tests)
+  > Test suite for nginx.
+
+### [yajo](https://github.com/yajo)
+- 🌟 👤 [yajo](https://github.com/yajo) Starred [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck)
+  > DroidDeck brings the SteamOS experience to Android
 
 
 <!-- nav -->
@@ -85,7 +123,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-19 16:08:22 UTC*
+*Last updated at 2026-12-19 19:58:48 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
