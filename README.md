@@ -8,13 +8,29 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
+### [Xe](https://github.com/Xe)
+- 🌟 👤 [Xe](https://github.com/Xe) Starred [Evernow/StandaloneSim](https://github.com/Evernow/StandaloneSim)
+  > Experimental standalone sim based off Anomech that'll load the sim in a completely disconnected game...
+
 ### [dustinblackman](https://github.com/dustinblackman)
 - 🌟 👤 [dustinblackman](https://github.com/dustinblackman) Starred [jub0t/Concat](https://github.com/jub0t/Concat)
   > The open-source CapCut alternative (with MCP).
 
+### [fengjixuchui](https://github.com/fengjixuchui)
+- 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) to [fengjixuchui/freefall](https://github.com/fengjixuchui/freefall)
+  > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th...
+- 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [saadkamal/opensky](https://github.com/saadkamal/opensky) to [fengjixuchui/opensky](https://github.com/fengjixuchui/opensky)
+  > The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto...
+- 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [techlinn/MemPE](https://github.com/techlinn/MemPE) to [fengjixuchui/MemPE1](https://github.com/fengjixuchui/MemPE1)
+  > Windows PE memory dumper and rebuilder for loaded and manually mapped EXEs and DLLs
+
 ### [johndpope](https://github.com/johndpope)
 - 🌟 👤 [johndpope](https://github.com/johndpope) Starred [futurepaul/bitcoinmath](https://github.com/futurepaul/bitcoinmath)
   > Open-source Lean 4 research monorepo: Bitcoin/elliptic-curve cryptography (secp256k1, NIST P-521, EC...
+
+### [mbrt](https://github.com/mbrt)
+- 🌟 👤 [mbrt](https://github.com/mbrt) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
+  > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
 
 ### [nikivdev](https://github.com/nikivdev)
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [fritzo/hstar-lean](https://github.com/fritzo/hstar-lean)
@@ -25,10 +41,14 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Single-pass (3a+17)n^3 Muon polar orthogonalization on H100/B200. Up to 5.53x vs Polar Express, 1.86...
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [riverai-org/godel](https://github.com/riverai-org/godel)
   > Gödel: A proof-carrying systems and GPU programming language built from the ground up
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [argimenes/mutable-os](https://github.com/argimenes/mutable-os)
+  > Another version of Codex OS rebuilt with Astra as a reactive block-tree based system in SolidJS.
 
 ### [nitrohorse](https://github.com/nitrohorse)
 - 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [open-webui/open-webui](https://github.com/open-webui/open-webui)
   > User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [ZeetLex/knitting-library](https://github.com/ZeetLex/knitting-library)
+  > Knitting Library is a self-hosted personal knitting pattern manager. Upload PDF patterns or scanned ...
 
 ### [pims](https://github.com/pims)
 - 🌟 👤 [pims](https://github.com/pims) Starred [samwillis/pixel-city](https://github.com/samwillis/pixel-city)
@@ -38,13 +58,17 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [scriptsrc](https://github.com/scriptsrc) Starred [mikegrima/cloudaux-lite](https://github.com/mikegrima/cloudaux-lite)
   > This is a slimmed down version of Netflix-Skunkworks/cloudaux
 
+### [thomasdarimont](https://github.com/thomasdarimont)
+- 🌟 👤 [thomasdarimont](https://github.com/thomasdarimont) Starred [anaba5is/anatomy-studio](https://github.com/anaba5is/anatomy-studio)
+  > Interactive 3D human anatomy explorer, layered dissection, paired trunk axial CT (T1-L5), and precli...
+
 
 <!-- nav -->
 [← 2026-12-19](archive/2026/12/19.md)
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-20 07:15:28 UTC*
+*Last updated at 2026-12-20 13:52:27 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
