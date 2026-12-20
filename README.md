@@ -43,6 +43,15 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Gödel: A proof-carrying systems and GPU programming language built from the ground up
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [argimenes/mutable-os](https://github.com/argimenes/mutable-os)
   > Another version of Codex OS rebuilt with Astra as a reactive block-tree based system in SolidJS.
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [maximus-powers/muat](https://github.com/maximus-powers/muat)
+  > Do the activation signatures of neural networks on fixed probes contain behavioral information?
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [MapleTechLabs/tessera](https://github.com/MapleTechLabs/tessera)
+  > Shared Effect UI primitives, design tokens, and web and native renderers for Hazel and Bark.
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [cloudflare/web-bot-auth](https://github.com/cloudflare/web-bot-auth)
+  > Sign and verify orchestrated HTTP requests
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [Milky2018/wasmoon](https://github.com/Milky2018/wasmoon)
+  > A slow and insecure runtime for WebAssembly
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [runtarahq/runtara-compiler](https://github.com/runtarahq/runtara-compiler)
 
 ### [nitrohorse](https://github.com/nitrohorse)
 - 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [open-webui/open-webui](https://github.com/open-webui/open-webui)
@@ -58,9 +67,19 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [scriptsrc](https://github.com/scriptsrc) Starred [mikegrima/cloudaux-lite](https://github.com/mikegrima/cloudaux-lite)
   > This is a slimmed down version of Netflix-Skunkworks/cloudaux
 
+### [stephenlb](https://github.com/stephenlb)
+- 🌟 👤 [stephenlb](https://github.com/stephenlb) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+  > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th...
+
 ### [thomasdarimont](https://github.com/thomasdarimont)
 - 🌟 👤 [thomasdarimont](https://github.com/thomasdarimont) Starred [anaba5is/anatomy-studio](https://github.com/anaba5is/anatomy-studio)
   > Interactive 3D human anatomy explorer, layered dissection, paired trunk axial CT (T1-L5), and precli...
+
+### [tuhdo](https://github.com/tuhdo)
+- 🌟 👤 [tuhdo](https://github.com/tuhdo) Starred [bizbox-asia/box-adb](https://github.com/bizbox-asia/box-adb)
+  > ADB rewritten in Rust: up to 483× faster. Warm sessions, structured UI tree, direct UTF-8 input, fas...
+- 🍴 👤 [tuhdo](https://github.com/tuhdo) Forked [bizbox-asia/box-adb](https://github.com/bizbox-asia/box-adb) to [tuhdo/box-adb](https://github.com/tuhdo/box-adb)
+  > ADB rewritten in Rust: up to 483× faster. Warm sessions, structured UI tree, direct UTF-8 input, fas...
 
 
 <!-- nav -->
@@ -68,7 +87,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-20 13:52:27 UTC*
+*Last updated at 2026-12-20 18:00:28 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
