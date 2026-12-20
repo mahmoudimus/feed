@@ -12,6 +12,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [Xe](https://github.com/Xe) Starred [Evernow/StandaloneSim](https://github.com/Evernow/StandaloneSim)
   > Experimental standalone sim based off Anomech that'll load the sim in a completely disconnected game...
 
+### [bbugdigger](https://github.com/bbugdigger)
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
+  > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+
 ### [dustinblackman](https://github.com/dustinblackman)
 - 🌟 👤 [dustinblackman](https://github.com/dustinblackman) Starred [jub0t/Concat](https://github.com/jub0t/Concat)
   > The open-source CapCut alternative (with MCP).
@@ -52,6 +56,18 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [Milky2018/wasmoon](https://github.com/Milky2018/wasmoon)
   > A slow and insecure runtime for WebAssembly
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [runtarahq/runtara-compiler](https://github.com/runtarahq/runtara-compiler)
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [fermionresearch/eigen-swa](https://github.com/fermionresearch/eigen-swa)
+  > Curvature-conditioned Eigen-SWA and exact symmetry teleportation. GPT-2 (124M) to 3.28 val loss in 2...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [zach0028/oxil](https://github.com/zach0028/oxil)
+  > Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [lfglabs-dev/turbo-lean](https://github.com/lfglabs-dev/turbo-lean)
+  > Content-addressed incremental verifier, parallel Lake build orchestrator, sandboxed PR gate, and Zyg...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [niteria/vane-dictate](https://github.com/niteria/vane-dictate)
+  > Local Apple Neural Engine voice dictation daemon built on vane
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [joshuaswarren/neuralsplice](https://github.com/joshuaswarren/neuralsplice)
+  > NeuralSplice — Adaptive cross-engine inference runtime with Neural Reflex and Neural Conductor
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [lfglabs-dev/verity](https://github.com/lfglabs-dev/verity)
+  > Formally verified smart contracts gives mathematical certainty across all inputs and execution paths...
 
 ### [nitrohorse](https://github.com/nitrohorse)
 - 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [open-webui/open-webui](https://github.com/open-webui/open-webui)
@@ -71,15 +87,11 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [stephenlb](https://github.com/stephenlb) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
   > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th...
 
-### [thomasdarimont](https://github.com/thomasdarimont)
-- 🌟 👤 [thomasdarimont](https://github.com/thomasdarimont) Starred [anaba5is/anatomy-studio](https://github.com/anaba5is/anatomy-studio)
-  > Interactive 3D human anatomy explorer, layered dissection, paired trunk axial CT (T1-L5), and precli...
-
 ### [tuhdo](https://github.com/tuhdo)
 - 🌟 👤 [tuhdo](https://github.com/tuhdo) Starred [bizbox-asia/box-adb](https://github.com/bizbox-asia/box-adb)
-  > ADB rewritten in Rust: up to 483× faster. Warm sessions, structured UI tree, direct UTF-8 input, fas...
+  > ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fas...
 - 🍴 👤 [tuhdo](https://github.com/tuhdo) Forked [bizbox-asia/box-adb](https://github.com/bizbox-asia/box-adb) to [tuhdo/box-adb](https://github.com/tuhdo/box-adb)
-  > ADB rewritten in Rust: up to 483× faster. Warm sessions, structured UI tree, direct UTF-8 input, fas...
+  > ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fas...
 
 
 <!-- nav -->
@@ -87,7 +99,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-20 18:00:28 UTC*
+*Last updated at 2026-12-20 21:10:34 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
