@@ -8,11 +8,18 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
-### [Wenzel](https://github.com/Wenzel)
-- 🌟 👤 [Wenzel](https://github.com/Wenzel) Starred [AFLplusplus/qemu-libafl-bridge](https://github.com/AFLplusplus/qemu-libafl-bridge)
-  > A patched QEMU that exposes an interface for LibAFL-based fuzzers
-- 🍴 👤 [Wenzel](https://github.com/Wenzel) Forked [AFLplusplus/qemu-libafl-bridge](https://github.com/AFLplusplus/qemu-libafl-bridge) to [Wenzel/qemu-libafl-bridge](https://github.com/Wenzel/qemu-libafl-bridge)
-  > A patched QEMU that exposes an interface for LibAFL-based fuzzers
+### [ThaumicMekanism](https://github.com/ThaumicMekanism)
+- 🍴 👤 [ThaumicMekanism](https://github.com/ThaumicMekanism) Forked [google-research/harness2](https://github.com/google-research/harness2) to [ThaumicMekanism/harness2](https://github.com/ThaumicMekanism/harness2)
+
+### [afiskon](https://github.com/afiskon)
+- 🌟 👤 [afiskon](https://github.com/afiskon) Starred [ThinkersJournal/vulkane](https://github.com/ThinkersJournal/vulkane)
+  > Vulkan API bindings
+- 🌟 👤 [afiskon](https://github.com/afiskon) Starred [vulkano-rs/vulkano](https://github.com/vulkano-rs/vulkano)
+  > Safe and rich Rust wrapper around the Vulkan API
+- 🌟 👤 [afiskon](https://github.com/afiskon) Starred [KyleMayes/vulkanalia](https://github.com/KyleMayes/vulkanalia)
+  > Vulkan bindings for Rust.
+- 🌟 👤 [afiskon](https://github.com/afiskon) Starred [danielkeller/maia](https://github.com/danielkeller/maia)
+  > Safe low-level Vulkan bindings for Rust
 
 ### [artem](https://github.com/artem)
 - 🌟 👤 [artem](https://github.com/artem) Starred [taehnkim/webxtract](https://github.com/taehnkim/webxtract)
@@ -29,11 +36,34 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [emcfarlane](https://github.com/emcfarlane) Starred [tpope/vim-fugitive](https://github.com/tpope/vim-fugitive)
   > fugitive.vim: A Git wrapper so awesome, it should be illegal
 
+### [frol](https://github.com/frol)
+- 🌟 👤 [frol](https://github.com/frol) Starred [neuphonic/neutts](https://github.com/neuphonic/neutts)
+  > On-device TTS model by Neuphonic
+
 ### [guilsa](https://github.com/guilsa)
 - 🌟 👤 [guilsa](https://github.com/guilsa) Starred [samugit83/redamon](https://github.com/samugit83/redamon)
   > Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, au...
 - 🌟 👤 [guilsa](https://github.com/guilsa) Starred [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI)
   > Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads an...
+
+### [illnyang](https://github.com/illnyang)
+- 🌟 👤 [illnyang](https://github.com/illnyang) Starred [wieslawsoltes/FerroUI](https://github.com/wieslawsoltes/FerroUI)
+  > Cross-platform UI framework for Rust: declarative Rust UI with signals and React-like components (rs...
+
+### [imrehg](https://github.com/imrehg)
+- 🌟 👤 [imrehg](https://github.com/imrehg) Starred [gufo-org/gufo](https://github.com/gufo-org/gufo)
+  > The open-source AI engine for AMD Ryzen AI: Strix Halo, Gorgon Halo, Strix Point and Gorgon Point, 3...
+
+### [jedisct1](https://github.com/jedisct1)
+- 🌟 👤 [jedisct1](https://github.com/jedisct1) Starred [dy/jz](https://github.com/dy/jz)
+  > JS to WASM compiler
+
+### [jentfoo](https://github.com/jentfoo)
+- 🍴 👤 [jentfoo](https://github.com/jentfoo) Forked [tailscale/nfsv4](https://github.com/tailscale/nfsv4) to [jentfoo/nfsv4](https://github.com/jentfoo/nfsv4)
+  > NFSv4 server library for Go
+- 🍴 👤 [jentfoo](https://github.com/jentfoo) Forked [tailscale/tailcatchat](https://github.com/tailscale/tailcatchat) to [jentfoo/tailcatchat](https://github.com/jentfoo/tailcatchat)
+  > Instant encrypted ephemeral web chats and transfers
+- 🍴 👤 [jentfoo](https://github.com/jentfoo) Forked [tailscale/rogitproxy](https://github.com/tailscale/rogitproxy) to [jentfoo/rogitproxy](https://github.com/jentfoo/rogitproxy)
 
 ### [johndpope](https://github.com/johndpope)
 - 🌟 👤 [johndpope](https://github.com/johndpope) Starred [DeepanshuMishraa/sheet](https://github.com/DeepanshuMishraa/sheet)
@@ -50,6 +80,18 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 - 🌟 👤 [johndpope](https://github.com/johndpope) Starred [kobimusic/dettato](https://github.com/kobimusic/dettato)
   > SOTA multi-instrument audio-to-MIDI transcriber
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [realler13/film-skills](https://github.com/realler13/film-skills)
+  > 22 Agent Skills for making a film, music video or documentary with AI tools, from the first idea to ...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [realler13/film-skills](https://github.com/realler13/film-skills) to [johndpope/film-skills](https://github.com/johndpope/film-skills)
+  > 22 Agent Skills for making a film, music video or documentary with AI tools, from the first idea to ...
+
+### [kraxel](https://github.com/kraxel)
+- 🍴 👤 [kraxel](https://github.com/kraxel) Forked [rust-osdev/x86_64](https://github.com/rust-osdev/x86_64) to [kraxel/rust-x86_64](https://github.com/kraxel/rust-x86_64)
+  > Library to program x86_64 hardware.
+
+### [mohamed-barakat](https://github.com/mohamed-barakat)
+- 🌟 👤 [mohamed-barakat](https://github.com/mohamed-barakat) Starred [leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4)
+  > The math library of Lean 4
 
 ### [nitrohorse](https://github.com/nitrohorse)
 - 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [adhikary97/RingScope](https://github.com/adhikary97/RingScope)
@@ -72,10 +114,36 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > An open-source C++ library developed and used at Facebook.
 - 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [alibaba/PhotonLibOS](https://github.com/alibaba/PhotonLibOS)
   > Probably the fastest coroutine lib in the world!
+- 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [safe-c-project/safe-c](https://github.com/safe-c-project/safe-c)
+  > C and C++ with compile-time memory safety guarantees as strong as Rust
+- 🍴 👤 [realoriginal](https://github.com/realoriginal) Forked [microsoft/vcpkg](https://github.com/microsoft/vcpkg) to [realoriginal/vcpkg](https://github.com/realoriginal/vcpkg)
+  > C++ Library Manager for Windows, Linux, and MacOS
 
 ### [sfinktah](https://github.com/sfinktah)
 - 🍴 👤 [sfinktah](https://github.com/sfinktah) Forked [veracrypt/VeraCrypt](https://github.com/veracrypt/VeraCrypt) to [sfinktah/VeraCrypt](https://github.com/sfinktah/VeraCrypt)
   > Disk encryption with strong security based on TrueCrypt
+
+### [tarcieri](https://github.com/tarcieri)
+- 🚀 👤 [tarcieri](https://github.com/tarcieri) Made [shikaku-lang/shikaku](https://github.com/shikaku-lang/shikaku) public
+  > Proof language for authorization predicates
+
+### [vertical-blank](https://github.com/vertical-blank)
+- 🌟 👤 [vertical-blank](https://github.com/vertical-blank) Starred [2Jet2Set/Jet2](https://github.com/2Jet2Set/Jet2)
+  > Jet Set Radio Future for PC, Mac, Linux and Android: a source port from a 100% byte-matching decompi...
+- 🌟 👤 [vertical-blank](https://github.com/vertical-blank) Starred [2Jet2Set/Jet2Decomp](https://github.com/2Jet2Set/Jet2Decomp)
+  > Jet Set Radio Future decompiled
+
+### [williballenthin](https://github.com/williballenthin)
+- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [thebabush/ida-magic](https://github.com/thebabush/ida-magic)
+  > IDA Pro IPython magic across IDBs, using ida-nexus
+
+### [wl4g](https://github.com/wl4g)
+- 🍴 👤 [wl4g](https://github.com/wl4g) Forked [TopWent/mcp-clickhouse](https://github.com/TopWent/mcp-clickhouse) to [wl4g-ai/mcp-clickhouse](https://github.com/wl4g-ai/mcp-clickhouse)
+  > Model Context Protocol server exposing ClickHouse to LLM clients over stdio. Read-only by default, c...
+
+### [xeioex](https://github.com/xeioex)
+- 🌟 👤 [xeioex](https://github.com/xeioex) Starred [openai/jillclimb](https://github.com/openai/jillclimb)
+  > Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports ver...
 
 
 <!-- nav -->
@@ -83,7 +151,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-22 12:13:53 UTC*
+*Last updated at 2026-12-22 19:42:24 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
