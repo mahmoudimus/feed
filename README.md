@@ -8,8 +8,14 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
+### [Stanzilla](https://github.com/Stanzilla)
+- 🌟 👤 [Stanzilla](https://github.com/Stanzilla) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
+  > A stupidly fast language for building anything.
+
 ### [ThaumicMekanism](https://github.com/ThaumicMekanism)
 - 🍴 👤 [ThaumicMekanism](https://github.com/ThaumicMekanism) Forked [google-research/harness2](https://github.com/google-research/harness2) to [ThaumicMekanism/harness2](https://github.com/ThaumicMekanism/harness2)
+- 🍴 👤 [ThaumicMekanism](https://github.com/ThaumicMekanism) Forked [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) to [ThaumicMekanism/noca](https://github.com/ThaumicMekanism/noca)
+  > NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal w...
 
 ### [afiskon](https://github.com/afiskon)
 - 🌟 👤 [afiskon](https://github.com/afiskon) Starred [ThinkersJournal/vulkane](https://github.com/ThinkersJournal/vulkane)
@@ -23,6 +29,9 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ### [artem](https://github.com/artem)
 - 🌟 👤 [artem](https://github.com/artem) Starred [taehnkim/webxtract](https://github.com/taehnkim/webxtract)
+
+### [divan](https://github.com/divan)
+- 🌟 👤 [divan](https://github.com/divan) Starred [ArcaneLantern/a9iii-open-gate-test](https://github.com/ArcaneLantern/a9iii-open-gate-test)
 
 ### [dustinblackman](https://github.com/dustinblackman)
 - 🌟 👤 [dustinblackman](https://github.com/dustinblackman) Starred [apple/container](https://github.com/apple/container)
@@ -84,6 +93,28 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > 22 Agent Skills for making a film, music video or documentary with AI tools, from the first idea to ...
 - 🍴 👤 [johndpope](https://github.com/johndpope) Forked [realler13/film-skills](https://github.com/realler13/film-skills) to [johndpope/film-skills](https://github.com/johndpope/film-skills)
   > 22 Agent Skills for making a film, music video or documentary with AI tools, from the first idea to ...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [fakerybakery/overtone](https://github.com/fakerybakery/overtone)
+  > 48 kHz stereo audio bandwidth extension and codec restoration
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [supernovae/kybern-workshop](https://github.com/supernovae/kybern-workshop)
+  > Reproducible model experiments. Run, inspect, fork, extend
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [supernovae/kybern-workshop](https://github.com/supernovae/kybern-workshop) to [johndpope/kybern-workshop](https://github.com/johndpope/kybern-workshop)
+  > Reproducible model experiments. Run, inspect, fork, extend
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [NVlabs/nanolize](https://github.com/NVlabs/nanolize)
+  > Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [chester-hill-solutions/ratchet-strap](https://github.com/chester-hill-solutions/ratchet-strap)
+  > A ratchet for lint debt: identity and count baselines, a house-rules layer, and a CLI for ESLint
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [chester-hill-solutions/ratchet-strap](https://github.com/chester-hill-solutions/ratchet-strap) to [johndpope/ratchet-strap](https://github.com/johndpope/ratchet-strap)
+  > A ratchet for lint debt: identity and count baselines, a house-rules layer, and a CLI for ESLint
+
+### [jorgenschaefer](https://github.com/jorgenschaefer)
+- 🚀 👤 [jorgenschaefer](https://github.com/jorgenschaefer) Made [jorgenschaefer/notebook-chat](https://github.com/jorgenschaefer/notebook-chat) public
+  > A small NotebookLM clone: ask questions about your own documents and get answers with citations
+- 🚀 👤 [jorgenschaefer](https://github.com/jorgenschaefer) Made [jorgenschaefer/ki-redaktions-assistent](https://github.com/jorgenschaefer/ki-redaktions-assistent) public
+  > Text editor for German drafts where an AI suggests changes you accept or reject one by one
+
+### [kmelve](https://github.com/kmelve)
+- 🚀 👤 [kmelve](https://github.com/kmelve) Made [sanity-labs/context-mcp-bench](https://github.com/sanity-labs/context-mcp-bench) public
+  > Reproducible measurements of what Sanity Context MCP loads into an agent's context window
 
 ### [kraxel](https://github.com/kraxel)
 - 🍴 👤 [kraxel](https://github.com/kraxel) Forked [rust-osdev/x86_64](https://github.com/rust-osdev/x86_64) to [kraxel/rust-x86_64](https://github.com/kraxel/rust-x86_64)
@@ -93,15 +124,27 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [mohamed-barakat](https://github.com/mohamed-barakat) Starred [leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4)
   > The math library of Lean 4
 
+### [nikivdev](https://github.com/nikivdev)
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
+  > A stupidly fast language for building anything.
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [lambek-lang/lambek](https://github.com/lambek-lang/lambek)
+
 ### [nitrohorse](https://github.com/nitrohorse)
 - 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [adhikary97/RingScope](https://github.com/adhikary97/RingScope)
   > Local-first iOS dashboard for Oura Ring 4 over Bluetooth
 - 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [lxe/inference-optimization](https://github.com/lxe/inference-optimization)
   > A Markdown-first library of inference optimization techniques, with ranked search and a read-only AP...
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
+  > Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a per...
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
+  > Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. ...
 
 ### [pims](https://github.com/pims)
 - 🌟 👤 [pims](https://github.com/pims) Starred [apple/container](https://github.com/apple/container)
   > A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is ...
+
+### [randombit](https://github.com/randombit)
+- 🌟 👤 [randombit](https://github.com/randombit) Starred [anthropics/crypto-notes](https://github.com/anthropics/crypto-notes)
 
 ### [realoriginal](https://github.com/realoriginal)
 - 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)
@@ -123,6 +166,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [sfinktah](https://github.com/sfinktah) Forked [veracrypt/VeraCrypt](https://github.com/veracrypt/VeraCrypt) to [sfinktah/VeraCrypt](https://github.com/sfinktah/VeraCrypt)
   > Disk encryption with strong security based on TrueCrypt
 
+### [stepancheg](https://github.com/stepancheg)
+- 🌟 👤 [stepancheg](https://github.com/stepancheg) Starred [johnste/finicky](https://github.com/johnste/finicky)
+  > A macOS app for customizing which browser to start
+
 ### [tarcieri](https://github.com/tarcieri)
 - 🚀 👤 [tarcieri](https://github.com/tarcieri) Made [shikaku-lang/shikaku](https://github.com/shikaku-lang/shikaku) public
   > Proof language for authorization predicates
@@ -137,10 +184,6 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [thebabush/ida-magic](https://github.com/thebabush/ida-magic)
   > IDA Pro IPython magic across IDBs, using ida-nexus
 
-### [wl4g](https://github.com/wl4g)
-- 🍴 👤 [wl4g](https://github.com/wl4g) Forked [TopWent/mcp-clickhouse](https://github.com/TopWent/mcp-clickhouse) to [wl4g-ai/mcp-clickhouse](https://github.com/wl4g-ai/mcp-clickhouse)
-  > Model Context Protocol server exposing ClickHouse to LLM clients over stdio. Read-only by default, c...
-
 ### [xeioex](https://github.com/xeioex)
 - 🌟 👤 [xeioex](https://github.com/xeioex) Starred [openai/jillclimb](https://github.com/openai/jillclimb)
   > Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports ver...
@@ -151,7 +194,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-22 19:42:24 UTC*
+*Last updated at 2026-12-22 23:59:43 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
