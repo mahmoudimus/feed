@@ -13,8 +13,13 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ### [Stanzilla](https://github.com/Stanzilla)
 - 🌟 👤 [Stanzilla](https://github.com/Stanzilla) Starred [matthewp/artery](https://github.com/matthewp/artery)
+  > Cloudflare Workers in Blood
 - 🍴 👤 [Stanzilla](https://github.com/Stanzilla) Forked [simulationcraft/simc](https://github.com/simulationcraft/simc) to [Stanzilla/simc](https://github.com/Stanzilla/simc)
   > Simulationcraft engine/GUI
+- 🌟 👤 [Stanzilla](https://github.com/Stanzilla) Starred [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg)
+  > Spanner Code Graph empowers coding agents with enterprise codebase context.
+- 🌟 👤 [Stanzilla](https://github.com/Stanzilla) Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+  > The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter ...
 
 ### [Xe](https://github.com/Xe)
 - 🌟 👤 [Xe](https://github.com/Xe) Starred [xyproto/tinyhat](https://github.com/xyproto/tinyhat)
@@ -32,6 +37,18 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [dgilling](https://github.com/dgilling) Starred [openriti-platform/openriti](https://github.com/openriti-platform/openriti)
   > OpenRiti (formerly OpenChoreo) is an internal developer platform for Kubernetes
 
+### [dustinblackman](https://github.com/dustinblackman)
+- 🌟 👤 [dustinblackman](https://github.com/dustinblackman) Starred [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus)
+  > Self-hosted AI workspace. 
+
+### [h2non](https://github.com/h2non)
+- 🌟 👤 [h2non](https://github.com/h2non) Starred [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills)
+  > Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Ant...
+
+### [jedisct1](https://github.com/jedisct1)
+- 🌟 👤 [jedisct1](https://github.com/jedisct1) Starred [dirkdev98/maligator](https://github.com/dirkdev98/maligator)
+  > AOT JS to C compiler
+
 ### [jmzwcn](https://github.com/jmzwcn)
 - 🌟 👤 [jmzwcn](https://github.com/jmzwcn) Starred [ipfs/go-ds-crdt](https://github.com/ipfs/go-ds-crdt)
   > A distributed go-datastore implementation using Merkle-CRDTs.
@@ -39,6 +56,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [johndpope](https://github.com/johndpope)
 - 🌟 👤 [johndpope](https://github.com/johndpope) Starred [HyRo34/Minimax-H3-Temporal-Latent-Upscaler](https://github.com/HyRo34/Minimax-H3-Temporal-Latent-Upscaler)
   > Adaptive latent-space temporal repair and joint spatial upscaling for MiniMax H3 in ComfyUI.
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [vanyashuvalov/one-take-harness](https://github.com/vanyashuvalov/one-take-harness)
+  > One Take Harness · Music composition, sound discovery and production tools for agents.
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [vanyashuvalov/one-take-harness](https://github.com/vanyashuvalov/one-take-harness) to [johndpope/one-take-harness](https://github.com/johndpope/one-take-harness)
+  > One Take Harness · Music composition, sound discovery and production tools for agents.
 
 ### [lapets](https://github.com/lapets)
 - 🚀 👤 [lapets](https://github.com/lapets) Made [FastFin/swpx-access](https://github.com/FastFin/swpx-access) public
@@ -63,6 +84,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Vitruves/msvc-osx](https://github.com/Vitruves/msvc-osx)
   > Microsoft's real MSVC compiler, running natively on Apple Silicon. No VM, no Wine.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shina-lab/sail-x86](https://github.com/shina-lab/sail-x86)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shina-lab/sail-llvm](https://github.com/shina-lab/sail-llvm)
 
 ### [nikivdev](https://github.com/nikivdev)
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [Keen-Technologies/atari_benchmark](https://github.com/Keen-Technologies/atari_benchmark)
@@ -73,14 +96,41 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Blazing fast font rasterizer
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [overyonder/kambr](https://github.com/overyonder/kambr)
   > Kambr is a SIMD programming language. Write vector and scalar work together and inspect the instruct...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [Effect-TS/effect-days-2026-workshop](https://github.com/Effect-TS/effect-days-2026-workshop)
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [just-be-dev/telos](https://github.com/just-be-dev/telos)
+  > Telos: a small language with effects
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [nodecode-ai/nodecode](https://github.com/nodecode-ai/nodecode)
+  > A living agent organism in Lisp.
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [leostera/ultralang](https://github.com/leostera/ultralang)
+  > Agent-native, live-modifiable, model-checkable language for CPU/GPU
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [erfanzar/inferrax](https://github.com/erfanzar/inferrax)
+  > Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE model...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [PycKamil/skyfall](https://github.com/PycKamil/skyfall)
+  > A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your scree...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [moonbitlang/tree-sitter-moonbit](https://github.com/moonbitlang/tree-sitter-moonbit)
+  > tree-sitter grammar for moonbit
 
 ### [nitrohorse](https://github.com/nitrohorse)
 - 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [linkwarden/linkwarden](https://github.com/linkwarden/linkwarden)
   > ⚡️⚡️⚡️ Self-hosted collaborative bookmark manager to collect, read, annotate, and fully preserve wha...
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [OleksandrChekhovskyi/hax](https://github.com/OleksandrChekhovskyi/hax)
+  > A minimalist, terminal-native coding agent written in C.
+
+### [qiyuangong](https://github.com/qiyuangong)
+- 🌟 👤 [qiyuangong](https://github.com/qiyuangong) Starred [apache/trafficserver](https://github.com/apache/trafficserver)
+  > Apache Traffic Server™ is a fast, scalable and extensible HTTP/1.1 and HTTP/2 compliant caching prox...
+
+### [realoriginal](https://github.com/realoriginal)
+- 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [rems-project/sail](https://github.com/rems-project/sail)
+  > Sail architecture definition language
 
 ### [spotlightishere](https://github.com/spotlightishere)
 - 🌟 👤 [spotlightishere](https://github.com/spotlightishere) Starred [microsoft/MIDI](https://github.com/microsoft/MIDI)
   > Windows MIDI Services
+
+### [stephenlb](https://github.com/stephenlb)
+- 🌟 👤 [stephenlb](https://github.com/stephenlb) Starred [gnomegnomeII/raskell](https://github.com/gnomegnomeII/raskell)
+  > Raskell (formerly RawHaskell): a strict functional language with Haskell syntax and Ruby ergonomics,...
 
 ### [tabjy](https://github.com/tabjy)
 - 🌟 👤 [tabjy](https://github.com/tabjy) Starred [logonoff/windows-screensavers](https://github.com/logonoff/windows-screensavers)
@@ -101,6 +151,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Run Hermes Agent's terminal, file and code tools inside a Cua Space
 - 🌟 👤 [zchee](https://github.com/zchee) Starred [portable-markdown/pmd-rs](https://github.com/portable-markdown/pmd-rs)
   > The reference implementation of Portable Markdown (PMD) in Rust
+- 🌟 👤 [zchee](https://github.com/zchee) Starred [Stanford-Trinity/ARTEMIS](https://github.com/Stanford-Trinity/ARTEMIS)
 
 
 <!-- nav -->
@@ -108,7 +159,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-23 11:54:28 UTC*
+*Last updated at 2026-12-23 18:18:58 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
