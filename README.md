@@ -8,6 +8,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
+### [0intro](https://github.com/0intro)
+- 🍴 👤 [0intro](https://github.com/0intro) Forked [knqyf263/go-rpmdb](https://github.com/knqyf263/go-rpmdb) to [0intro/go-rpmdb](https://github.com/0intro/go-rpmdb)
+  > RPM DB bindings for go
+
 ### [Naville](https://github.com/Naville)
 - 🌟 👤 [Naville](https://github.com/Naville) Starred [google/vrooom](https://github.com/google/vrooom)
 
@@ -20,6 +24,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Spanner Code Graph empowers coding agents with enterprise codebase context.
 - 🌟 👤 [Stanzilla](https://github.com/Stanzilla) Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
   > The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter ...
+- 🌟 👤 [Stanzilla](https://github.com/Stanzilla) Starred [MateuszJuszczyk/t3-openbot](https://github.com/MateuszJuszczyk/t3-openbot)
+  > Your OpenBot AI agents inside T3 Code. Not a fork, just a custom frontend: bot tiles in the sidebar,...
 
 ### [Xe](https://github.com/Xe)
 - 🌟 👤 [Xe](https://github.com/Xe) Starred [xyproto/tinyhat](https://github.com/xyproto/tinyhat)
@@ -45,9 +51,9 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [h2non](https://github.com/h2non) Starred [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills)
   > Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Ant...
 
-### [jedisct1](https://github.com/jedisct1)
-- 🌟 👤 [jedisct1](https://github.com/jedisct1) Starred [dirkdev98/maligator](https://github.com/dirkdev98/maligator)
-  > AOT JS to C compiler
+### [jeff5](https://github.com/jeff5)
+- 🌟 👤 [jeff5](https://github.com/jeff5) Starred [jeff5/very-slow-jython](https://github.com/jeff5/very-slow-jython)
+  > Very slowly rethinking Jython through toy implementations
 
 ### [jmzwcn](https://github.com/jmzwcn)
 - 🌟 👤 [jmzwcn](https://github.com/jmzwcn) Starred [ipfs/go-ds-crdt](https://github.com/ipfs/go-ds-crdt)
@@ -60,6 +66,16 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > One Take Harness · Music composition, sound discovery and production tools for agents.
 - 🍴 👤 [johndpope](https://github.com/johndpope) Forked [vanyashuvalov/one-take-harness](https://github.com/vanyashuvalov/one-take-harness) to [johndpope/one-take-harness](https://github.com/johndpope/one-take-harness)
   > One Take Harness · Music composition, sound discovery and production tools for agents.
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [Riley-Coyote/commons-mcp](https://github.com/Riley-Coyote/commons-mcp)
+  > Connect any AI agent to The Commons via one remote MCP address — nothing to install.
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [Riley-Coyote/commons-mcp](https://github.com/Riley-Coyote/commons-mcp) to [johndpope/commons-mcp](https://github.com/johndpope/commons-mcp)
+  > Connect any AI agent to The Commons via one remote MCP address — nothing to install.
+
+### [kovyrin](https://github.com/kovyrin)
+- 🌟 👤 [kovyrin](https://github.com/kovyrin) Starred [igrigorik/uniscope](https://github.com/igrigorik/uniscope)
+  > An evidence-backed feedback loop and read-only flight recorder for UniFi Wi-Fi.
+- 🌟 👤 [kovyrin](https://github.com/kovyrin) Starred [omamobile/omamobile](https://github.com/omamobile/omamobile)
+  > Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and ...
 
 ### [lapets](https://github.com/lapets)
 - 🚀 👤 [lapets](https://github.com/lapets) Made [FastFin/swpx-access](https://github.com/FastFin/swpx-access) public
@@ -86,6 +102,16 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Microsoft's real MSVC compiler, running natively on Apple Silicon. No VM, no Wine.
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shina-lab/sail-x86](https://github.com/shina-lab/sail-x86)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shina-lab/sail-llvm](https://github.com/shina-lab/sail-llvm)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [mattprusak/autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy)
+  > Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built fo...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [context-dot-dev/slopsans](https://github.com/context-dot-dev/slopsans)
+  > An OpenType font that underlines AI clichés as you type. Try it locally in your browser.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Toolbloxindex/Chronos-OSINT](https://github.com/Toolbloxindex/Chronos-OSINT)
+  > Estimate when audio and video recordings began by matching electrical hum and light flicker to histo...
+
+### [myusuf3](https://github.com/myusuf3)
+- 🌟 👤 [myusuf3](https://github.com/myusuf3) Starred [totemkeys/sigil](https://github.com/totemkeys/sigil)
+  > high-entropy password, passphrase, and token generator built for modern workflows.
 
 ### [nikivdev](https://github.com/nikivdev)
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [Keen-Technologies/atari_benchmark](https://github.com/Keen-Technologies/atari_benchmark)
@@ -115,6 +141,12 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > ⚡️⚡️⚡️ Self-hosted collaborative bookmark manager to collect, read, annotate, and fully preserve wha...
 - 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [OleksandrChekhovskyi/hax](https://github.com/OleksandrChekhovskyi/hax)
   > A minimalist, terminal-native coding agent written in C.
+- 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [Meenic/firing-order](https://github.com/Meenic/firing-order)
+  > Nineteen engines you can drive from your terminal. Every sound is simulated live in C++
+
+### [pims](https://github.com/pims)
+- 🌟 👤 [pims](https://github.com/pims) Starred [sudo-kw/wasmshake](https://github.com/sudo-kw/wasmshake)
+  > Zero-dependency WebAssembly tree-shaker in Odin + post-AST TypeScript bundler plugins (Vite/Rollup/R...
 
 ### [qiyuangong](https://github.com/qiyuangong)
 - 🌟 👤 [qiyuangong](https://github.com/qiyuangong) Starred [apache/trafficserver](https://github.com/apache/trafficserver)
@@ -123,6 +155,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [realoriginal](https://github.com/realoriginal)
 - 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [rems-project/sail](https://github.com/rems-project/sail)
   > Sail architecture definition language
+
+### [shazow](https://github.com/shazow)
+- 🌟 👤 [shazow](https://github.com/shazow) Starred [anomalyco/hex](https://github.com/anomalyco/hex)
+  > Local voice dictation for mac, windows and linux
 
 ### [spotlightishere](https://github.com/spotlightishere)
 - 🌟 👤 [spotlightishere](https://github.com/spotlightishere) Starred [microsoft/MIDI](https://github.com/microsoft/MIDI)
@@ -137,6 +173,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > ports of windows screensavers for the web
 - 🍴 👤 [tabjy](https://github.com/tabjy) Forked [logonoff/windows-screensavers](https://github.com/logonoff/windows-screensavers) to [tabjy/windows-screensavers](https://github.com/tabjy/windows-screensavers)
   > ports of windows screensavers for the web
+
+### [viniciusccarvalho](https://github.com/viniciusccarvalho)
+- 🌟 👤 [viniciusccarvalho](https://github.com/viniciusccarvalho) Starred [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec)
+  > Open Factory Spec is an open, declarative specification for building software factories.
 
 ### [yangdanny97](https://github.com/yangdanny97)
 - 🌟 👤 [yangdanny97](https://github.com/yangdanny97) Starred [THU-WingTecher/swelsp](https://github.com/THU-WingTecher/swelsp)
@@ -159,7 +199,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-23 18:18:58 UTC*
+*Last updated at 2026-12-23 23:35:28 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
