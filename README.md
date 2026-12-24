@@ -12,6 +12,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [GrandpaGameHacker](https://github.com/GrandpaGameHacker) Starred [Bndrwe/bob](https://github.com/Bndrwe/bob)
   > A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.
 
+### [Trollicus](https://github.com/Trollicus)
+- 🌟 👤 [Trollicus](https://github.com/Trollicus) Starred [OpenAPI-Lab/ImGui-Studio](https://github.com/OpenAPI-Lab/ImGui-Studio)
+  > A native visual editor and code generator for Dear ImGui. Design interfaces, preview them live, and ...
+
 ### [Xe](https://github.com/Xe)
 - 🌟 👤 [Xe](https://github.com/Xe) Starred [mikolalysenko/ratnes](https://github.com/mikolalysenko/ratnes)
   > A hardware-accurate NES emulator in Rattle that doubles as a formal semantics of the console. We hav...
@@ -19,6 +23,12 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [archercreat](https://github.com/archercreat)
 - 🍴 👤 [archercreat](https://github.com/archercreat) Forked [Security-Experts-Community/sandbox-cli](https://github.com/Security-Experts-Community/sandbox-cli) to [archercreat/sandbox-cli](https://github.com/archercreat/sandbox-cli)
   > CLI instrument for easy working with PT Sandbox
+
+### [bbugdigger](https://github.com/bbugdigger)
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [Niko1221/Strata](https://github.com/Niko1221/Strata)
+  > Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inferenc...
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
+  > Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on ...
 
 ### [dustinblackman](https://github.com/dustinblackman)
 - 🌟 👤 [dustinblackman](https://github.com/dustinblackman) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
@@ -59,6 +69,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [johndpope](https://github.com/johndpope)
 - 🌟 👤 [johndpope](https://github.com/johndpope) Starred [thePloggy/CreatorOS-Studio](https://github.com/thePloggy/CreatorOS-Studio)
   > Open-source Higgsfield on your own GPU: train a recurring character, turn a one-line brief into an e...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [ahkimkoo/ComfyUI-ABC-Remixer](https://github.com/ahkimkoo/ComfyUI-ABC-Remixer)
+  > Rewrite song melodies in ABC notation (SheetSage2 / YuE2 / ACE Music) to avoid copyright while prese...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [ahkimkoo/ComfyUI-ABC-Remixer](https://github.com/ahkimkoo/ComfyUI-ABC-Remixer) to [johndpope/ComfyUI-ABC-Remixer](https://github.com/johndpope/ComfyUI-ABC-Remixer)
+  > Rewrite song melodies in ABC notation (SheetSage2 / YuE2 / ACE Music) to avoid copyright while prese...
 
 ### [kovyrin](https://github.com/kovyrin)
 - 🌟 👤 [kovyrin](https://github.com/kovyrin) Starred [ehmo/imsg](https://github.com/ehmo/imsg)
@@ -74,11 +88,13 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🚀 👤 [mahmoud](https://github.com/mahmoud) Made [mahmoud/literllm](https://github.com/mahmoud/literllm) public
   > litellm's API for OpenAI, Anthropic, Gemini and Deepgram, on httpx alone. A knork of litellm.
 
+### [mekanix](https://github.com/mekanix)
+- 🍴 👤 [mekanix](https://github.com/mekanix) Forked [maolan/vocal](https://github.com/maolan/vocal) to [mekanix/maolan-vocal](https://github.com/mekanix/maolan-vocal)
+  > Vocal manipulation based on RVC
+
 ### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ehmo/imsg](https://github.com/ehmo/imsg)
-  > Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [DtcMan/fastload](https://github.com/DtcMan/fastload)
-  > Opens large x64 Windows programs in IDA much faster, ready to work with right away.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [HeroesLament/newmodem](https://github.com/HeroesLament/newmodem)
+  > Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem
 
 ### [nikivdev](https://github.com/nikivdev)
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [fare/towers](https://github.com/fare/towers)
@@ -105,7 +121,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-24 17:34:04 UTC*
+*Last updated at 2026-12-24 22:16:29 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
