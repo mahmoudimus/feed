@@ -8,10 +8,24 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
+### [JeffLi1993](https://github.com/JeffLi1993)
+- 🌟 👤 [JeffLi1993](https://github.com/JeffLi1993) Starred [JeffLi1993/aeo-prompt-research](https://github.com/JeffLi1993/aeo-prompt-research)
+  > PromptResearch — Discover what people ask AI and how AI searches
+
+### [TomasVotruba](https://github.com/TomasVotruba)
+- 🍴 👤 [TomasVotruba](https://github.com/TomasVotruba) Forked [thorsten/phpMyFAQ](https://github.com/thorsten/phpMyFAQ) to [TomasVotruba/phpMyFAQ](https://github.com/TomasVotruba/phpMyFAQ)
+  > phpMyFAQ - Open Source FAQ web application for PHP 8.4+ and MySQL, PostgreSQL and other databases
+- 🌟 👤 [TomasVotruba](https://github.com/TomasVotruba) Starred [aws/aws-sdk-php](https://github.com/aws/aws-sdk-php)
+  > Official repository of the AWS SDK for PHP (@awsforphp)
+
 ### [afiskon](https://github.com/afiskon)
 - 🌟 👤 [afiskon](https://github.com/afiskon) Starred [kplabs-pl/reed-solomon-ccsds](https://github.com/kplabs-pl/reed-solomon-ccsds)
 - 🌟 👤 [afiskon](https://github.com/afiskon) Starred [tomerfiliba-org/reedsolomon](https://github.com/tomerfiliba-org/reedsolomon)
   > ⏳🛡 Pythonic universal errors-and-erasures Reed-Solomon codec to protect your data from errors and bi...
+
+### [bwhaley](https://github.com/bwhaley)
+- 🌟 👤 [bwhaley](https://github.com/bwhaley) Starred [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review)
+  > An AI-powered security review GitHub Action using Claude to analyze code changes for security vulner...
 
 ### [h2non](https://github.com/h2non)
 - 🍴 👤 [h2non](https://github.com/h2non) Forked [wassengerhq/whatsapp-chatgpt-bot-python](https://github.com/wassengerhq/whatsapp-chatgpt-bot-python) to [h2non/whatsapp-chatgpt-bot-python](https://github.com/h2non/whatsapp-chatgpt-bot-python)
@@ -23,6 +37,18 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [h2non](https://github.com/h2non) Forked [wassengerhq/whatsapp-chatgpt-bot-csharp](https://github.com/wassengerhq/whatsapp-chatgpt-bot-csharp) to [h2non/whatsapp-chatgpt-bot-csharp](https://github.com/h2non/whatsapp-chatgpt-bot-csharp)
   > Ready-to-use, customizable WhatsApp AI GPT4o Chatbot in C# for your Business. Supports GPT-4o with t...
 
+### [heartever](https://github.com/heartever)
+- 🍴 👤 [heartever](https://github.com/heartever) Forked [earendil-works/pi](https://github.com/earendil-works/pi) to [heartever/pi](https://github.com/heartever/pi)
+  > AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+- 🍴 👤 [heartever](https://github.com/heartever) Forked [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) to [heartever/gemini-cli](https://github.com/heartever/gemini-cli)
+  > An open-source AI agent that brings the power of Gemini directly into your terminal.
+- 🍴 👤 [heartever](https://github.com/heartever) Forked [openai/codex](https://github.com/openai/codex) to [heartever/codex](https://github.com/heartever/codex)
+  > Coding agent that runs in your terminal
+
+### [jedisct1](https://github.com/jedisct1)
+- 🌟 👤 [jedisct1](https://github.com/jedisct1) Starred [vercel-labs/quickjs-wasi](https://github.com/vercel-labs/quickjs-wasi)
+  > Snapshotable JavaScript runtime via WebAssembly. Runs QuickJS-NG compiled to WASM with the ability t...
+
 ### [johndpope](https://github.com/johndpope)
 - 🌟 👤 [johndpope](https://github.com/johndpope) Starred [mimbres/YourMT3](https://github.com/mimbres/YourMT3)
   > multi-task and multi-track music transcription for everyone
@@ -33,9 +59,31 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🍴 👤 [johndpope](https://github.com/johndpope) Forked [DerpcatMusic/KONTRA](https://github.com/DerpcatMusic/KONTRA) to [johndpope/KONTRA](https://github.com/johndpope/KONTRA)
   > Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalo...
 
+### [mbr](https://github.com/mbr)
+- 🍴 👤 [mbr](https://github.com/mbr) Forked [dev-elph/reviewer](https://github.com/dev-elph/reviewer) to [mbr/reviewer](https://github.com/mbr/reviewer)
+  > Offline-first macOS app for reviewing GitHub pull requests
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [hitori-chan/rda](https://github.com/hitori-chan/rda)
+  > IDA from the command line
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ashhart/HKV](https://github.com/ashhart/HKV)
+  > HorizonKV
+
 ### [nikivdev](https://github.com/nikivdev)
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [eaplatanios/ryft](https://github.com/eaplatanios/ryft)
   > A Rust Framework for Tracing, Automatic Differentiation, and Just-In-Time Compilation
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [erfanzar/EasyDeL](https://github.com/erfanzar/EasyDeL)
+  > Accelerate, Optimize performance with streamlined training and serving options with JAX.
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [coreplanelabs/loglane](https://github.com/coreplanelabs/loglane)
+  > Open-source, OpenTelemetry-native observability built for agents. Logs, traces and metrics on your o...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [rysana-os/ftlc](https://github.com/rysana-os/ftlc)
+  > FTLC is a C and C++ compiler
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [bobzhang/lean.mbt](https://github.com/bobzhang/lean.mbt)
+  > Lean 4 kernel type checker ported to MoonBit
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [oxcl/tunfetch](https://github.com/oxcl/tunfetch)
+  > ⚡Blazingly fast drop-in fetch() replacement for Cloudflare Workers with SOCKS5 and HTTP proxy suppor...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin)
+  > A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit ...
 
 ### [nitrohorse](https://github.com/nitrohorse)
 - 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize)
@@ -44,6 +92,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 ### [notfoundry](https://github.com/notfoundry)
 - 🍴 👤 [notfoundry](https://github.com/notfoundry) Forked [cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) to [notfoundry/talktofit-3d-exercises](https://github.com/notfoundry/talktofit-3d-exercises)
   > 680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.
+
+### [sfinktah](https://github.com/sfinktah)
+- 🍴 👤 [sfinktah](https://github.com/sfinktah) Forked [Siguza/aea1](https://github.com/Siguza/aea1) to [sfinktah/extract-dmg-aea](https://github.com/sfinktah/extract-dmg-aea)
+  > AEA metadata dumper
 
 ### [shazow](https://github.com/shazow)
 - 🌟 👤 [shazow](https://github.com/shazow) Starred [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)
@@ -68,7 +120,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-26 07:54:13 UTC*
+*Last updated at 2026-12-26 14:30:31 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
