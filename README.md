@@ -18,6 +18,10 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [KIC](https://github.com/KIC) Starred [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
   > Autonomous Hacking Agent for Red Team
 
+### [MrChromebox](https://github.com/MrChromebox)
+- 🍴 👤 [MrChromebox](https://github.com/MrChromebox) Forked [death7654/Chrultrabook-Tools](https://github.com/death7654/Chrultrabook-Tools) to [MrChromebox/Chrultrabook-Tools](https://github.com/MrChromebox/Chrultrabook-Tools)
+  > User-friendly configuration utility for Chromebooks running an alternate OS
+
 ### [Xyl2k](https://github.com/Xyl2k)
 - 🌟 👤 [Xyl2k](https://github.com/Xyl2k) Starred [glftpd/glftpd](https://github.com/glftpd/glftpd)
   > High-performance, secure FTP/FTPS daemon for Linux and FreeBSD with mandatory OpenSSL TLS (kTLS) and...
@@ -26,17 +30,22 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [afiskon](https://github.com/afiskon) Starred [crozone/ReedSolomonCCSDS](https://github.com/crozone/ReedSolomonCCSDS)
   > Reed Solomon (255, 223) CCSDS in C#.
 
-### [alexazhou](https://github.com/alexazhou)
-- 🌟 👤 [alexazhou](https://github.com/alexazhou) Starred [Yuri-NagaSaki/CattoPic](https://github.com/Yuri-NagaSaki/CattoPic)
-  > ImageFlow Serverless Version
-
 ### [bbugdigger](https://github.com/bbugdigger)
 - 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
   > Bin2Bin obfuscator for C, C++, and Rust Windows PE x64/x86 software protection (EXE, DLL, SYS)
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [RitOnchain/llm-inference-engineering](https://github.com/RitOnchain/llm-inference-engineering)
+  > LLM inference engineering from zero to frontier scale: the maths, GPU physics, serving engines, quan...
 
 ### [dustinblackman](https://github.com/dustinblackman)
 - 🌟 👤 [dustinblackman](https://github.com/dustinblackman) Starred [orhun/ratspace](https://github.com/orhun/ratspace)
   > Your terminals and apps, together in one space 🐀🌌
+- 🌟 👤 [dustinblackman](https://github.com/dustinblackman) Starred [dtolnay/miniserde](https://github.com/dtolnay/miniserde)
+  > Data structure serialization library with several opposite design goals from Serde
+
+### [emcfarlane](https://github.com/emcfarlane)
+- 🚀 👤 [emcfarlane](https://github.com/emcfarlane) Made [emcfarlane/picovdb-mujoco](https://github.com/emcfarlane/picovdb-mujoco) public
+- 🌟 👤 [emcfarlane](https://github.com/emcfarlane) Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+  > The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter ...
 
 ### [fengjixuchui](https://github.com/fengjixuchui)
 - 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [eversinc33/Karyo](https://github.com/eversinc33/Karyo) to [fengjixuchui/Karyo1](https://github.com/fengjixuchui/Karyo1)
@@ -59,10 +68,14 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Pion — an agent-friendly, zero-LLVM, C-speed, natively multithreaded systems programming language wi...
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [mbrock/filnix](https://github.com/mbrock/filnix)
   > Fil-C as a Nix C/C++ toolchain and cross platform
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [welcome-to-the-sunny-side/misa77](https://github.com/welcome-to-the-sunny-side/misa77)
+  > A compression library that ruthlessly prioritises decode throughput. misa77 offers much faster decom...
 
 ### [pims](https://github.com/pims)
 - 🌟 👤 [pims](https://github.com/pims) Starred [PeaBrane/rattle-sgl](https://github.com/PeaBrane/rattle-sgl)
   > A verified scheduling core for single-device LLM serving in Rattle
+- 🌟 👤 [pims](https://github.com/pims) Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+  > The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter ...
 
 ### [williballenthin](https://github.com/williballenthin)
 - 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [captaincole/OpenReturn](https://github.com/captaincole/OpenReturn)
@@ -78,7 +91,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-27 17:09:30 UTC*
+*Last updated at 2026-12-27 21:37:53 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
