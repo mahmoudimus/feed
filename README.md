@@ -8,33 +8,45 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
+### [1ilsang](https://github.com/1ilsang)
+- 🌟 👤 [1ilsang](https://github.com/1ilsang) Starred [meta/astryx](https://github.com/meta/astryx)
+  > An open source design system that's fully customizable and agent ready
+- 🍴 👤 [1ilsang](https://github.com/1ilsang) Forked [meta/astryx](https://github.com/meta/astryx) to [1ilsang/astryx](https://github.com/1ilsang/astryx)
+  > An open source design system that's fully customizable and agent ready
+
+### [afiskon](https://github.com/afiskon)
+- 🌟 👤 [afiskon](https://github.com/afiskon) Starred [crozone/ReedSolomonCCSDS](https://github.com/crozone/ReedSolomonCCSDS)
+  > Reed Solomon (255, 223) CCSDS in C#.
+
+### [bbugdigger](https://github.com/bbugdigger)
+- 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [x86byte/ent8](https://github.com/x86byte/ent8)
+  > Bin2Bin obfuscator for C, C++, and Rust Windows PE x64/x86 software protection (EXE, DLL, SYS)
+
+### [dustinblackman](https://github.com/dustinblackman)
+- 🌟 👤 [dustinblackman](https://github.com/dustinblackman) Starred [orhun/ratspace](https://github.com/orhun/ratspace)
+  > Your terminals and apps, together in one space 🐀🌌
+
 ### [emcfarlane](https://github.com/emcfarlane)
 - 🌟 👤 [emcfarlane](https://github.com/emcfarlane) Starred [Tencent-Hunyuan/Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1)
   > From Images to High-Fidelity 3D Assets with Production-Ready PBR Material
-
-### [fcakyon](https://github.com/fcakyon)
-- 🌟 👤 [fcakyon](https://github.com/fcakyon) Starred [fcakyon/kalan](https://github.com/fcakyon/kalan)
-  > See remaining AI usage, reset times and subscription credits for Codex, Claude and Antigravity.
 
 ### [fengjixuchui](https://github.com/fengjixuchui)
 - 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [eversinc33/Karyo](https://github.com/eversinc33/Karyo) to [fengjixuchui/Karyo1](https://github.com/fengjixuchui/Karyo1)
   > Agent-first binary lifter and deobfuscation/devirtualization framework.
 
 ### [johndpope](https://github.com/johndpope)
-- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [scottonanski/conversational-avatar](https://github.com/scottonanski/conversational-avatar)
-  > Photorealistic real-time conversational avatar: photographic library, FLOAT/Fast evaluation, persist...
-- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [scottonanski/conversational-avatar](https://github.com/scottonanski/conversational-avatar) to [johndpope/conversational-avatar](https://github.com/johndpope/conversational-avatar)
-  > Photorealistic real-time conversational avatar: photographic library, FLOAT/Fast evaluation, persist...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [ashhart/HKV](https://github.com/ashhart/HKV)
+  > HorizonKV
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [ashhart/HKV](https://github.com/ashhart/HKV) to [johndpope/HKV](https://github.com/johndpope/HKV)
+  > HorizonKV
 
-### [qiyuangong](https://github.com/qiyuangong)
-- 🌟 👤 [qiyuangong](https://github.com/qiyuangong) Starred [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli)
-  > A CLI for interacting with Google Colab runtimes
+### [nikivdev](https://github.com/nikivdev)
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [AFK-surf/pion](https://github.com/AFK-surf/pion)
+  > Pion — an agent-friendly, zero-LLVM, C-speed, natively multithreaded systems programming language wi...
 
-### [zchee](https://github.com/zchee)
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [WindySha/iOSStore](https://github.com/WindySha/iOSStore)
-  > Search, browse and download iOS apps from the App Store on Android, decrypt them offline with a Fair...
-- 🌟 👤 [zchee](https://github.com/zchee) Starred [majd/ipatool](https://github.com/majd/ipatool)
-  > Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps...
+### [williballenthin](https://github.com/williballenthin)
+- 🌟 👤 [williballenthin](https://github.com/williballenthin) Starred [captaincole/OpenReturn](https://github.com/captaincole/OpenReturn)
+  > A Complete Tax Engine and AI CPA
 
 
 <!-- nav -->
@@ -42,7 +54,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-27 03:03:10 UTC*
+*Last updated at 2026-12-27 10:46:10 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
