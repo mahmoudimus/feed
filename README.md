@@ -8,6 +8,9 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
+### [Bluebugs](https://github.com/Bluebugs)
+- 🌟 👤 [Bluebugs](https://github.com/Bluebugs) Starred [tree-db/rusty-gopher](https://github.com/tree-db/rusty-gopher)
+
 ### [BrianStadnicki](https://github.com/BrianStadnicki)
 - 🌟 👤 [BrianStadnicki](https://github.com/BrianStadnicki) Starred [pkukielka/gitfold](https://github.com/pkukielka/gitfold)
   > Mount any git revision or branch as a directory, no checkout needed: copy-on-write workspaces for co...
@@ -23,6 +26,8 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with W...
 - 🌟 👤 [Xe](https://github.com/Xe) Starred [tiann/iDroid](https://github.com/tiann/iDroid)
   > Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No...
+- 🌟 👤 [Xe](https://github.com/Xe) Starred [kklemon/gpucc](https://github.com/kklemon/gpucc)
+  > An experimental fully GPU-based C compiler
 
 ### [bbugdigger](https://github.com/bbugdigger)
 - 🌟 👤 [bbugdigger](https://github.com/bbugdigger) Starred [goabiaryan/awesome-gpu-engineering](https://github.com/goabiaryan/awesome-gpu-engineering)
@@ -52,9 +57,24 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [imrehg](https://github.com/imrehg) Starred [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap)
   > Reliable model swapping for any local AI server. Chosen by thousands of users.  Batteries included. ...
 
+### [jart](https://github.com/jart)
+- 🌟 👤 [jart](https://github.com/jart) Starred [nikvdp/cosmo-go](https://github.com/nikvdp/cosmo-go)
+
 ### [jirkamarsik](https://github.com/jirkamarsik)
 - 🍴 👤 [jirkamarsik](https://github.com/jirkamarsik) Forked [glaures/forestshuffle-automa](https://github.com/glaures/forestshuffle-automa) to [jirkamarsik/forestshuffle-dartmoor-automa](https://github.com/jirkamarsik/forestshuffle-dartmoor-automa)
   > An app for the Forest Shuffle Automa
+
+### [johndpope](https://github.com/johndpope)
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [xikhar/shadeland](https://github.com/xikhar/shadeland)
+  > A hand-painted tropical island you can reshape in the browser. Plain WebGL 2, no libraries, no asset...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [xikhar/shadeland](https://github.com/xikhar/shadeland) to [johndpope/shadeland](https://github.com/johndpope/shadeland)
+  > A hand-painted tropical island you can reshape in the browser. Plain WebGL 2, no libraries, no asset...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [calebhat/nova-synth-oss](https://github.com/calebhat/nova-synth-oss)
+  > NOVA Synth & NOVA Synth FX — GPLv3 C++20/JUCE/OpenGL VST3 synth, sample chopper & studio FX rack wit...
+- 🍴 👤 [johndpope](https://github.com/johndpope) Forked [calebhat/nova-synth-oss](https://github.com/calebhat/nova-synth-oss) to [johndpope/nova-synth-oss](https://github.com/johndpope/nova-synth-oss)
+  > NOVA Synth & NOVA Synth FX — GPLv3 C++20/JUCE/OpenGL VST3 synth, sample chopper & studio FX rack wit...
+- 🌟 👤 [johndpope](https://github.com/johndpope) Starred [facebookresearch/stem-fission](https://github.com/facebookresearch/stem-fission)
+  > Stem Fission is a state of the art audio source separation model. It takes a song as input, and spli...
 
 ### [mmikeww](https://github.com/mmikeww)
 - 🌟 👤 [mmikeww](https://github.com/mmikeww) Starred [morluto/rea](https://github.com/morluto/rea)
@@ -96,14 +116,16 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [shanselman](https://github.com/shanselman) Starred [tshop-app/tshop](https://github.com/tshop-app/tshop)
   > shop for the ayn thor
 
+### [shazow](https://github.com/shazow)
+- 🌟 👤 [shazow](https://github.com/shazow) Starred [thisis-Blake/gguf-cassette](https://github.com/thisis-Blake/gguf-cassette)
+  > Reversible 34MB expert-slot binary patches for quantized MoE GGUF models - zero serving overhead in ...
+
 ### [spotlightishere](https://github.com/spotlightishere)
 - 🌟 👤 [spotlightishere](https://github.com/spotlightishere) Starred [hannob/passportcerts](https://github.com/hannob/passportcerts)
 
-### [xyproto](https://github.com/xyproto)
-- 🌟 👤 [xyproto](https://github.com/xyproto) Starred [diamondburned/dissent](https://github.com/diamondburned/dissent)
-  > Tiny native Discord app
-- 🌟 👤 [xyproto](https://github.com/xyproto) Starred [kklemon/gpucc](https://github.com/kklemon/gpucc)
-  > An experimental fully GPU-based C compiler
+### [willshiao](https://github.com/willshiao)
+- 🌟 👤 [willshiao](https://github.com/willshiao) Starred [jesdga95/basalt](https://github.com/jesdga95/basalt)
+  > Local inference engine optimized for NVIDIA Blackwell
 
 ### [zhkl0228](https://github.com/zhkl0228)
 - 🌟 👤 [zhkl0228](https://github.com/zhkl0228) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
@@ -115,7 +137,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-29 18:21:57 UTC*
+*Last updated at 2026-12-29 23:58:59 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
