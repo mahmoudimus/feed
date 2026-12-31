@@ -8,9 +8,15 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 
 ## Today's Activity
 
+### [Fox2Code](https://github.com/Fox2Code)
+- 🌟 👤 [Fox2Code](https://github.com/Fox2Code) Starred [VulpineFoxSoftware/FoxiROM](https://github.com/VulpineFoxSoftware/FoxiROM)
+  > The next generation of Android custom ROM (All in one repo)
+
 ### [Trollicus](https://github.com/Trollicus)
 - 🌟 👤 [Trollicus](https://github.com/Trollicus) Starred [Elliesaur/CyutieVM](https://github.com/Elliesaur/CyutieVM)
   > Cyutie? You? Yeah. CyutieVM is a .NET Virtual Machine that is watermarked. It packs a punch for huma...
+- 🌟 👤 [Trollicus](https://github.com/Trollicus) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
+  > A stupidly fast language for building anything.
 
 ### [fengjixuchui](https://github.com/fengjixuchui)
 - 🍴 👤 [fengjixuchui](https://github.com/fengjixuchui) Forked [laoxinH/modlab-sandbox](https://github.com/laoxinH/modlab-sandbox) to [fengjixuchui/modlab-sandbox](https://github.com/fengjixuchui/modlab-sandbox)
@@ -72,8 +78,15 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [johnmccabe](https://github.com/johnmccabe) Starred [cyriltovena/leech](https://github.com/cyriltovena/leech)
   > A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clea...
 
+### [juicycleff](https://github.com/juicycleff)
+- 🚀 👤 [juicycleff](https://github.com/juicycleff) Made [lotaki/lotaki](https://github.com/lotaki/lotaki) public
+
 ### [mihaip](https://github.com/mihaip)
 - 🍴 👤 [mihaip](https://github.com/mihaip) Forked [Korkman/mac-emulator-finder](https://github.com/Korkman/mac-emulator-finder) to [mihaip/mac-emulator-finder](https://github.com/mihaip/mac-emulator-finder)
+
+### [mikehearn](https://github.com/mikehearn)
+- 🍴 👤 [mikehearn](https://github.com/mikehearn) Forked [omacom/try-omarchy](https://github.com/omacom/try-omarchy) to [mikehearn/try-omarchy](https://github.com/mikehearn/try-omarchy)
+  > Run Omarchy on MacOS without any setup.
 
 ### [nikivdev](https://github.com/nikivdev)
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [hamb1y/nimblechonk](https://github.com/hamb1y/nimblechonk)
@@ -84,6 +97,14 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
   > Read Once, Loop Many: fast long-context decoding for looped language models in vLLM (training-free, ...
 - 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [ErstinAn/titanprecond](https://github.com/ErstinAn/titanprecond)
   > Matrix / preconditioned optimizers (Muon family) for research on torchtitan
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [tsotchke/eshkol](https://github.com/tsotchke/eshkol)
+  > High-Performance LISP-like language for Scientific Computing and AI written in C++
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [Tsotchke-Corporation/tsotchke-workbench](https://github.com/Tsotchke-Corporation/tsotchke-workbench)
+  > Tsotchke Workbench (Same Circuit?): Zero-wallet, offline-verifiable bounded quantum preflight (Q0-Q2...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [tsotchke/tensorcore](https://github.com/tsotchke/tensorcore)
+  > CUDA-equivalent tensor-core acceleration for Apple Silicon. C-ABI kernel library wrapping simdgroup_...
+- 🌟 👤 [nikivdev](https://github.com/nikivdev) Starred [freetonik/maiar](https://github.com/freetonik/maiar)
+  > Visual canvas for multi-agent work
 
 ### [nitrohorse](https://github.com/nitrohorse)
 - 🌟 👤 [nitrohorse](https://github.com/nitrohorse) Starred [DavidBellamy/claude-sift-beacon-evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
@@ -92,11 +113,15 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 - 🌟 👤 [pims](https://github.com/pims) Starred [lonje/froxel](https://github.com/lonje/froxel)
   > Voxel editor in Rust with a GPU path tracer, glTF export with bones, Rhai scripting, and an MCP serv...
 
-### [stephenlb](https://github.com/stephenlb)
-- 🌟 👤 [stephenlb](https://github.com/stephenlb) Starred [paul-burchard/entropy-metrics](https://github.com/paul-burchard/entropy-metrics)
-  > Code to accompany my paper, "Cut-Paste Metrics: A More Natural Approach to Approximate String Matchi...
-- 🌟 👤 [stephenlb](https://github.com/stephenlb) Starred [hvckfy/Rattle-Fang](https://github.com/hvckfy/Rattle-Fang)
-  > Rattle web framework inspired by Gin
+### [richardstartin](https://github.com/richardstartin)
+- 🌟 👤 [richardstartin](https://github.com/richardstartin) Starred [moditect/compilateral](https://github.com/moditect/compilateral)
+  > A Maven plug-in for paralelizing Java compilation
+
+### [simonw](https://github.com/simonw)
+- 🌟 👤 [simonw](https://github.com/simonw) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
+  > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
+- 🌟 👤 [simonw](https://github.com/simonw) Starred [NJannasch/unkernel-rs](https://github.com/NJannasch/unkernel-rs)
+  > Embeddable Linux micro-VM sandbox for AI agents, Python & Rust — zero Docker, zero KVM, zero root (W...
 
 ### [vladmihalcea](https://github.com/vladmihalcea)
 - 🌟 👤 [vladmihalcea](https://github.com/vladmihalcea) Starred [bddicken/papers](https://github.com/bddicken/papers)
@@ -110,7 +135,7 @@ Today's public activity from users I follow (plus anyone listed in `custom_users
 <!-- /nav -->
 
 ---
-*Last updated at 2026-12-31 15:50:21 UTC*
+*Last updated at 2026-12-31 21:37:26 UTC*
 <!-- archive-link -->
 *Historical records are stored in the [`archive`](archive/2026/12) directory.*
 <!-- /archive-link -->
